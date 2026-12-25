@@ -124,3 +124,23 @@ Bleibt dunkel (#111827) — passt jetzt visuell zum Hero. Keine Änderung nötig
 5. Mobile (375px) testen: Alles lesbar, Touch-Targets intakt
 6. Lighthouse: Score muss > 90 bleiben
 7. Kontrast WCAG: Weiß auf Navy = 15.4:1 (weit über 4.5:1 Minimum)
+
+---
+
+## Umsetzungsstand
+
+Stand: umgesetzt auf Branch `claude/sleepy-maxwell-b84my9`. Die Spec wurde bewusst an die spätere Teal-Konsolidierung (Commit `f299b2d`) angepasst:
+
+| Spec-Punkt | Stand | Abweichung |
+|------------|-------|------------|
+| Dunkler Hero (Navy-Gradient) | Umgesetzt | Navy ist `#0C1425` (statt `#0F172A`), mit Teal-Glow |
+| Text auf Dunkel (weiß / Slate) | Umgesetzt | Subtext in `text-white/70` statt `#94A3B8` |
+| CTA Primary / Secondary | Umgesetzt | Primär-CTA ist Teal `#5EEAD4` auf Navy, nicht Emerald |
+| Mockups mit Glow-Schatten | Umgesetzt | Glow in Teal |
+| Übergang Hero → Seite | Umgesetzt | Ziel ist Cream `#FAF8F2` (Seitenhintergrund), nicht Weiß |
+| Gradient-Akzente (Buttons, Cards, Divider) | Umgesetzt | Tone-on-tone Teal statt Emerald→Navy |
+| Marquee bleibt dunkel | Umgesetzt | Marquee ist aktuell nicht auf der Startseite eingebunden |
+
+**Bewusst nicht übernommen:** Emerald `#059669` als Primärfarbe und Weiß als Seitenhintergrund. Beides wurde durch die Teal/Cream-Palette ersetzt.
+
+**Offen:** Visuelle Prüfung im Browser (Mobile 375px, Kontrast, Übergang) steht noch aus.
