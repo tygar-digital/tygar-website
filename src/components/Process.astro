@@ -1,7 +1,7 @@
 ---
 import { gang, BREITE } from '../lib/tiger-gang';
 const { data } = Astro.props;
-const pose = gang(0.04);
+const pose = gang(0.2);
 ---
 <section class="way" id="ablauf" aria-labelledby="ablauf-titel">
   <h2 id="ablauf-titel">{data.heading}</h2>
@@ -24,7 +24,7 @@ const pose = gang(0.04);
   // Der Schritt hängt am zurückgelegten Weg: Die Pfoten rutschen nicht, und wer steht, bewegt die Beine nicht.
   import { gang, SCHRITT, BREITE } from '../lib/tiger-gang';
 
-  const TEMPO = 2.2; // höchstens Schrittzyklen pro Sekunde
+  const TEMPO = 1.3; // höchstens Schrittzyklen pro Sekunde
   const w = document.getElementById('walk') as unknown as SVGSVGElement;
   const bahn = w.parentElement as HTMLElement;
   const pfade = Array.from(w.querySelectorAll('path'));
@@ -43,7 +43,7 @@ const pose = gang(0.04);
     v += (Math.min(TEMPO * zyklus, rest * 3) - v) * Math.min(1, dt * 6);
     x = Math.min(ende, x + v * dt);
     w.style.transform = `translateX(${x}px)`;
-    gang(0.04 + x / zyklus).forEach((d, i) => pfade[i].setAttribute('d', d));
+    gang(0.2 + x / zyklus).forEach((d, i) => pfade[i].setAttribute('d', d));
     laeuft = sichtbar && (rest > 0.5 || v > 1);
     if (laeuft) requestAnimationFrame(bild); else v = 0;
   }

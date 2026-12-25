@@ -48,6 +48,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 
 | Datum | Was |
 |---|---|
+| 25.12.2026 | Gang des Tigers nach Jans Rückmeldung neu gebaut: Skelett einer Großkatze, lange langsame Schritte, keine Löcher mehr |
 | 25.12.2026 | Start wie im Originalvorschlag: drei Websites im Bogen, Tiger steht. Tiger im Ablauf läuft mit neuer Gehbewegung |
 | 25.12.2026 | Jan hat das neue Design freigegeben (O1) |
 | 25.12.2026 | Diese Datei angelegt. Zusammengeführten Stand geprüft und neu gemessen. Datenschutz: Schriften und Formularfelder berichtigt. Neun tote Sprunglinks in den Demos behoben. Startbilder verkleinert, Ladegewicht wieder unter der Grenze |
