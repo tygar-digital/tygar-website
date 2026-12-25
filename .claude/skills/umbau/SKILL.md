@@ -14,6 +14,6 @@ Du koordinierst nur. Planen, Umsetzen und Prüfen übernehmen die Helfer `planer
 5. **Nachbessern.** Bei NACHBESSERN die Mängelliste wörtlich an `umsetzer` geben, dann zurück zu 4.
    Maßstab bleibt der Plan: Neue Anforderungen kommen während der Schleife nicht dazu. Was schon vorher so war und kein Kriterium verletzt, wird im Bericht genannt, nicht nachgebessert.
 6. **Stoppen,** wenn der Prüfer BESTANDEN meldet, nach drei Prüfrunden oder wenn derselbe Mangel zweimal bleibt. In den letzten beiden Fällen dem Nutzer den Stand und eine Empfehlung geben, nicht weiterprobieren.
-7. **Abschluss.** Erfüllte Kriterien im Plan abhaken, auf den Arbeitsbranch committen. Nach `main` nur mit ausdrücklichem Ja, denn das ist live.
+7. **Abschluss.** Erfüllte Kriterien im Plan abhaken, `STATUS.md` nach den Regeln dort aktualisieren, auf den Arbeitsbranch committen. Nach `main` nur mit ausdrücklichem Ja, denn das ist live.
 
 Schlussbericht: was jetzt geht, was nicht geht, was der Nutzer selbst tun muss, wie viele Runden nötig waren.

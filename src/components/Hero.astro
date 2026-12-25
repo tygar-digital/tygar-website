@@ -14,9 +14,9 @@ const { data } = Astro.props;
 
   <!-- Drei Bildschirme als scharfe Bilder, der Tiger läuft über den mittleren -->
   <div class="scene" role="img" aria-label={data.image_alt}>
-    <div class="frame f-links"><Picture src={screenCafe} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={80} alt="" loading="eager" /></div>
-    <div class="frame f-mitte"><Picture src={screenElektriker} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={80} alt="" loading="eager" /></div>
-    <div class="frame f-rechts"><Picture src={screenFriseur} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={80} alt="" loading="eager" /></div>
+    <div class="frame f-links"><Picture src={screenCafe} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={70} alt="" loading="eager" /></div>
+    <div class="frame f-mitte"><Picture src={screenElektriker} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={70} alt="" loading="eager" /></div>
+    <div class="frame f-rechts"><Picture src={screenFriseur} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={70} alt="" loading="eager" /></div>
     <div class="tiger-wrap"><Tiger label={data.image_alt} /></div>
   </div>
 </section>

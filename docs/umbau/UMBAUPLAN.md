@@ -8,20 +8,22 @@ Ein Schritt gilt erst als fertig, wenn **alle** seine Erfolgskriterien erfüllt 
 |---|---|---|
 | 1 Offene Punkte klären | Entscheiden | teilweise, siehe [ENTSCHEIDUNGEN.md](ENTSCHEIDUNGEN.md) |
 | 2 Prototyp der ganzen Seite | Entscheiden | gebaut, Freigabe offen |
-| 3 Absichern und messen | Fundament | offen |
-| 4 Designsystem und Inhalte | Fundament | offen |
-| 5 Bilder | Fundament | offen |
-| 6 Navigation und Start | Bauen | offen |
-| 7 „Und jetzt deine.“ | Bauen | offen |
-| 8 Übrige Sections | Bauen | offen |
-| 9 Anfrageformular | Bauen | offen |
-| 10 Demos bereinigen | Aufräumen | offen |
-| 11 Recht, Google, Statistik | Aufräumen | offen |
-| 12 Abnahme | Live gehen | offen |
+| 3 Absichern und messen | Fundament | gemessen, Rückweg ist Commit `ba81e45` statt Markierung `v1-alt` |
+| 4 Designsystem und Inhalte | Fundament | umgesetzt |
+| 5 Bilder | Fundament | umgesetzt, Bildlizenzen nicht geprüft |
+| 6 Navigation und Start | Bauen | umgesetzt, Freigabe offen |
+| 7 „Und jetzt deine.“ | Bauen | umgesetzt, Test auf echten Handys offen |
+| 8 Übrige Sections | Bauen | umgesetzt, Freigabe offen |
+| 9 Anfrageformular | Bauen | umgesetzt, Formulardienst fehlt (O5) |
+| 10 Demos bereinigen | Aufräumen | umgesetzt, Löschliste wartet auf Jan |
+| 11 Recht, Google, Statistik | Aufräumen | teilweise, wartet auf O4, O6, O8 und Rechtsprüfung |
+| 12 Abnahme | Live gehen | automatische Prüfungen bestanden, Freigabe und echte Geräte offen |
 | 13 Go-Live | Live gehen | offen |
 | 14 Auswertung | Live gehen | offen |
 
 **Reihenfolge:** Schritte 3 bis 9 brauchen die Freigabe aus Schritt 2. Schritte 10 und 11 können parallel dazu laufen. Go-Live wartet auf O2, O3, O4, O8 und O9.
+
+Der Status hier ist ein Überblick, der laufende Stand steht in [STATUS.md](../../STATUS.md). Die Kästchen unten sind noch nicht einzeln abgehakt.
 
 ## Ausgangslage
 

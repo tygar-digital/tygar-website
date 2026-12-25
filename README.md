@@ -1,6 +1,6 @@
 # Tygar Website – Astro + Tailwind
 
-Stand des Umbaus: siehe [docs/umbau/README.md](docs/umbau/README.md) (Plan, Entscheidungen, Referenz).
+Aktueller Stand: [STATUS.md](STATUS.md). Umbau: siehe [docs/umbau/README.md](docs/umbau/README.md) (Plan, Entscheidungen, Referenz).
 Gestaltung: [DESIGN.md](DESIGN.md). Inhalte: `src/data/content.json`.
 
 ## Setup
@@ -22,8 +22,6 @@ npm run build      # erzeugt dist/
 | Impressum, Datenschutz     | `src/pages/impressum.astro`, `src/pages/datenschutz.astro` |
 | Demo-Websites (statisch)   | `public/showcase/`, Liste in `vercel.json` |
 
-## Offen vor dem Go-Live
+## Aktueller Stand
 
-- Formular: Formspree-Endpunkt eintragen (`contact.endpoint`), erst danach werden Anfragen zugestellt
-- Preise, Zusagen, Hosting, Statistik: siehe `docs/umbau/ENTSCHEIDUNGEN.md` (O2 bis O9)
-- Rechtstexte prüfen lassen
+Erledigtes und Offenes: [STATUS.md](STATUS.md)

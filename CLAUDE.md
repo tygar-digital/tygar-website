@@ -4,10 +4,11 @@
 
 - **Live (`main`):** altes Design in Teal und Creme. Daran nichts mehr bauen.
 - **In Arbeit:** neues Design mit Tiger, Weiß, Beere und Lemon auf dem Branch `claude/nifty-bohr-nc3oj0`. Er vereint `claude/umbau-umsetzung` und `claude/exciting-gates-kzblrk`. Alle Arbeit an der Website baut darauf auf.
+- **Was ist erledigt, in Arbeit, offen?** Steht nur in `STATUS.md`. Vor jeder Arbeit lesen, danach aktualisieren, Regeln stehen dort.
 - **Plan und Entscheidungen:** `docs/umbau/README.md` auf diesem Branch.
 - **Vor jeder Änderung:** `git fetch` und nach neueren Ständen auf anderen Branches schauen. Bei Widerspruch Jan fragen.
 
-Nach dem Go-Live diesen Abschnitt löschen.
+Nach dem Go-Live diesen Abschnitt auf den Verweis zu `STATUS.md` kürzen.
 
 ---
 

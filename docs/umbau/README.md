@@ -1,6 +1,6 @@
 # Umbau der Tygar-Website: hier starten
 
-**Stand:** 25.12.2026. Im Code umgesetzt (Schritte 4 bis 9), noch nicht live. Offenes steht in `ENTSCHEIDUNGEN.md` und als offene Kriterien im Plan.
+**Aktueller Stand: [STATUS.md](../../STATUS.md).** Zuerst lesen. Dort steht, was erledigt, in Arbeit und offen ist.
 
 | Datei | Wofür |
 |---|---|
@@ -19,8 +19,7 @@
 3. `DESIGN.md` in diesem Ordner
 4. `UMBAUPLAN.md`
 
-`DESIGN.md` und `README.md` im Hauptordner beschreiben einen alten Stand und werden in Schritt 4 ersetzt.
-Der Code auf dem Branch zeigt noch einen verworfenen Entwurf in Orange, Rosa und Grün. Er dient nur als Gerüst.
+Ausnahme: Der Start weicht vom Prototyp ab. Drei scharfe Bildschirme und ein flacher, laufender Tiger ersetzen die 3D-Szene. Jans Freigabe steht aus (O1).
 
 ## Skripte
 
