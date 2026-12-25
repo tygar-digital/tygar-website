@@ -15,12 +15,12 @@
 | Preisrichtung | Bewusst günstig starten, um zu lernen |
 | Foto | Das vorhandene Foto `src/assets/jan.webp` bleibt |
 | Physiotherapie Nebel | Darf gezeigt werden |
+| Design (O1) | Am 25.12.2026 von Jan freigegeben, wie in der Vorschau gebaut. Im Start gilt der flache, laufende Tiger mit drei scharfen Bildschirmen statt der 3D-Szene |
 
 ## Noch offen
 
 | Nr. | Frage | Empfehlung | Blockiert |
 |---|---|---|---|
-| O1 | Ist der gesamte Prototyp freigegeben? | – | Schritte 3 bis 9 |
 | O2 | Preise: 290 € einmalig und 29 € im Monat für die ersten fünf Betriebe, danach 490 €. Terminbuchung 90 € und 10 € im Monat | So übernehmen | Go-Live |
 | O3 | Zusagen „monatlich kündbar“ und „zwei Korrekturrunden“ | Übernehmen, wenn sie zum Vertrag passen | Go-Live |
 | O4 | Hosting: Vercel Pro oder Cloudflare Pages? Der Gratistarif von Vercel ist nur für nicht-kommerzielle Seiten gedacht | Cloudflare Pages. Tarifbedingungen vor dem Wechsel nochmals prüfen | Go-Live |

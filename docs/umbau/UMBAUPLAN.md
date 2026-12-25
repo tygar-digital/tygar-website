@@ -7,17 +7,17 @@ Ein Schritt gilt erst als fertig, wenn **alle** seine Erfolgskriterien erfüllt 
 | Schritt | Phase | Status |
 |---|---|---|
 | 1 Offene Punkte klären | Entscheiden | teilweise, siehe [ENTSCHEIDUNGEN.md](ENTSCHEIDUNGEN.md) |
-| 2 Prototyp der ganzen Seite | Entscheiden | gebaut, Freigabe offen |
+| 2 Prototyp der ganzen Seite | Entscheiden | erledigt, Design am 25.12.2026 freigegeben |
 | 3 Absichern und messen | Fundament | gemessen, Rückweg ist Commit `ba81e45` statt Markierung `v1-alt` |
 | 4 Designsystem und Inhalte | Fundament | umgesetzt |
 | 5 Bilder | Fundament | umgesetzt, Bildlizenzen nicht geprüft |
-| 6 Navigation und Start | Bauen | umgesetzt, Freigabe offen |
+| 6 Navigation und Start | Bauen | umgesetzt und freigegeben |
 | 7 „Und jetzt deine.“ | Bauen | umgesetzt, Test auf echten Handys offen |
-| 8 Übrige Sections | Bauen | umgesetzt, Freigabe offen |
+| 8 Übrige Sections | Bauen | umgesetzt und freigegeben, Preise offen (O2, O3) |
 | 9 Anfrageformular | Bauen | umgesetzt, Formulardienst fehlt (O5) |
 | 10 Demos bereinigen | Aufräumen | umgesetzt, Löschliste wartet auf Jan |
 | 11 Recht, Google, Statistik | Aufräumen | teilweise, wartet auf O4, O6, O8 und Rechtsprüfung |
-| 12 Abnahme | Live gehen | automatische Prüfungen bestanden, Freigabe und echte Geräte offen |
+| 12 Abnahme | Live gehen | automatische Prüfungen bestanden, Design freigegeben, echte Geräte offen |
 | 13 Go-Live | Live gehen | offen |
 | 14 Auswertung | Live gehen | offen |
 
@@ -56,7 +56,7 @@ Der Status hier ist ein Überblick, der laufende Stand steht in [STATUS.md](../.
 **Erfolgskriterien**
 - [x] Alle acht Sections entworfen, für Rechner und Handy
 - [x] `pruefen.cjs` läuft ohne Fehler (25.12.2026)
-- [ ] Jan hat die ganze Seite freigegeben
+- [x] Jan hat die ganze Seite freigegeben (25.12.2026)
 
 ---
 

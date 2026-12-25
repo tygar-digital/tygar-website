@@ -19,7 +19,7 @@
 3. `DESIGN.md` in diesem Ordner
 4. `UMBAUPLAN.md`
 
-Ausnahme: Der Start weicht vom Prototyp ab. Drei scharfe Bildschirme und ein flacher, laufender Tiger ersetzen die 3D-Szene. Jans Freigabe steht aus (O1).
+Ausnahme: Der Start weicht vom Prototyp ab. Drei scharfe Bildschirme und ein flacher, laufender Tiger ersetzen die 3D-Szene. Von Jan am 25.12.2026 freigegeben.
 
 ## Skripte
 

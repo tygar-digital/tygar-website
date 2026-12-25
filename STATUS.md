@@ -18,11 +18,11 @@ Nichts. Wer etwas beginnt, trägt hier Aufgabe, Branch und Datum ein.
 
 ## Offen: braucht Jan
 
-Einzelheiten und Empfehlungen zu O1 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/umbau/ENTSCHEIDUNGEN.md).
+Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/umbau/ENTSCHEIDUNGEN.md).
 
 | Nr. | Punkt | Blockiert Go-Live |
 |---|---|---|
-| O1 | Design auf eigenem Handy und Rechner ansehen und freigeben. Der Tiger im Start ist flach und läuft, im Prototyp war er 3D | ja |
+| – | „Und jetzt deine.“ auf echtem iPhone und Android testen: Bleibt die Vorschau bei offener Tastatur sichtbar? | ja |
 | O2, O3 | Preise, „monatlich kündbar“, „zwei Korrekturrunden“ | ja |
 | O4 | Hosting: Cloudflare Pages oder Vercel Pro | ja |
 | O5 | Formspree-Konto anlegen. Bis dahin verschickt das Formular nichts | ja |
@@ -47,6 +47,7 @@ Einzelheiten und Empfehlungen zu O1 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 
 | Datum | Was |
 |---|---|
+| 25.12.2026 | Jan hat das neue Design freigegeben (O1) |
 | 25.12.2026 | Diese Datei angelegt. Zusammengeführten Stand geprüft und neu gemessen. Datenschutz: Schriften und Formularfelder berichtigt. Neun tote Sprunglinks in den Demos behoben. Startbilder verkleinert, Ladegewicht wieder unter der Grenze |
 | 25.12.2026 | Beide Umbau-Branches zusammengeführt. Friseur-Demo ohne fremde Server, doppelte Rechtsseiten entfernt |
 | 25.12.2026 | Ladezeit und Foto verbessert, Start mit scharfen Bildschirmen und laufendem Tiger |
