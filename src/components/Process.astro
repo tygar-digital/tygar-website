@@ -1,0 +1,35 @@
+---
+import tiger from '../assets/hero/tiger-ablauf.webp';
+const { data } = Astro.props;
+---
+<section class="way" id="ablauf" aria-labelledby="ablauf-titel">
+  <h2 id="ablauf-titel">{data.heading}</h2>
+  <div class="path">
+    <img id="walk" src={tiger.src} width={tiger.width} height={tiger.height} alt="" loading="lazy" decoding="async" />
+  </div>
+  <ol>
+    {data.steps.map((s: any) => (
+      <li>
+        <b>{s.when}</b>
+        <h3>{s.title}</h3>
+        <p>{s.text}</p>
+      </li>
+    ))}
+  </ol>
+</section>
+
+<script>
+  // Der Tiger läuft beim Scrollen die Linie entlang (nur ohne reduzierte Bewegung)
+  const w = document.getElementById('walk') as HTMLImageElement;
+  const pa = w.parentElement as HTMLElement;
+  const reduziert = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function wk() {
+    const r = pa.getBoundingClientRect();
+    const p = Math.max(0, Math.min(1, (innerHeight * 0.92 - r.bottom) / (innerHeight * 0.62)));
+    w.style.transform = 'translateX(' + p * (r.width - w.offsetWidth) + 'px)';
+  }
+  if (!reduziert) {
+    addEventListener('scroll', wk, { passive: true });
+    wk();
+  }
+</script>

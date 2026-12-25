@@ -1,0 +1,81 @@
+---
+import { mailto } from '../lib/mail';
+const { data, brand } = Astro.props;
+---
+<section class="fo" id="anfrage" aria-labelledby="anfrage-titel">
+  <div>
+    <h2 id="anfrage-titel">{data.heading}</h2>
+    <p>{data.text}</p>
+    <p class="note">Lieber per Mail? <a href={mailto}>{brand.email}</a></p>
+  </div>
+  <form novalidate data-endpoint={data.endpoint}
+    data-err-business={data.error_business} data-err-contact={data.error_contact}
+    data-err-send={data.error_send} data-success-heading={data.success_heading}
+    data-success-text={data.success_text}>
+    <div class="two">
+      <div>
+        <label class="q" for="fb">{data.business_label}</label>
+        <input id="fb" name="betrieb" required autocomplete="organization" />
+      </div>
+      <div>
+        <label class="q" for="fk">{data.contact_label}</label>
+        <input id="fk" name="kontakt" required />
+      </div>
+    </div>
+    <label class="q" for="fm">{data.message_label} <i>{data.optional}</i></label>
+    <textarea id="fm" name="nachricht" rows="3"></textarea>
+    <p class="err" role="alert"></p>
+    <button class="btn" type="submit">{data.cta}</button>
+    <p class="note">{data.privacy} <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+  </form>
+</section>
+
+<script>
+  const form = document.querySelector('form') as HTMLFormElement;
+  const fb = document.getElementById('fb') as HTMLInputElement;
+  const fk = document.getElementById('fk') as HTMLInputElement;
+  const fm = document.getElementById('fm') as HTMLTextAreaElement;
+  const err = document.querySelector('.err') as HTMLElement;
+  const endpoint = form.dataset.endpoint ?? '';
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const betrieb = fb.value.trim();
+    const kontakt = fk.value.trim();
+    if (!betrieb || !kontakt) {
+      err.textContent = !betrieb ? form.dataset.errBusiness! : form.dataset.errContact!;
+      (betrieb ? fk : fb).focus();
+      return;
+    }
+    err.textContent = '';
+
+    // Ohne Formulardienst (Endpunkt leer) wird nichts gesendet und das ehrlich gemeldet
+    if (!endpoint) { err.textContent = form.dataset.errSend!; return; }
+
+    const knopf = form.querySelector('button') as HTMLButtonElement;
+    knopf.disabled = true;
+    try {
+      const antwort = await fetch(endpoint, {
+        method: 'POST',
+        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ betrieb, kontakt, nachricht: fm.value.trim(), branche: (document.querySelector('input[name=t]:checked') as HTMLInputElement | null)?.value ?? '' }),
+      });
+      if (!antwort.ok) throw new Error('send failed');
+    } catch {
+      knopf.disabled = false;
+      err.textContent = form.dataset.errSend!;
+      return;
+    }
+
+    const d = document.createElement('div');
+    d.className = 'ok';
+    d.tabIndex = -1;
+    const h = document.createElement('h3');
+    h.textContent = form.dataset.successHeading!.replace('{betrieb}', betrieb);
+    const p = document.createElement('p');
+    p.textContent = form.dataset.successText!;
+    d.append(h, p);
+    form.replaceWith(d);
+    d.focus();
+  });
+</script>

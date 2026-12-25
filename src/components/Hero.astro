@@ -1,24 +1,15 @@
 ---
-import Tiger from './Tiger.astro';
-import { mailto } from '../lib/mail';
+import { Picture } from 'astro:assets';
+import tigerStage from '../assets/hero/tiger-stage.webp';
+
 const { data } = Astro.props;
 ---
-<section class="overflow-hidden bg-brand-tiger text-brand-pine">
-  <div class="wrap flex min-h-[calc(100svh-72px)] flex-col justify-between pt-8 lg:max-h-[1000px] lg:pt-[5vh]">
-    <h1 class="text-hero font-extrabold">
-      {data.headline.map((line: string) => <span class="mb-[0.18em] block">{line}</span>)}
-    </h1>
-
-    <div class="mt-6 flex flex-1 flex-col justify-between gap-10 lg:flex-row lg:items-end lg:gap-8">
-      <div class="lg:w-[30%] lg:shrink-0 lg:self-center">
-        <p class="max-w-[34ch] text-lead">{data.text}</p>
-        <div class="mt-7 flex flex-wrap items-center gap-x-7 gap-y-3">
-          <a href={mailto} class="btn">{data.cta}</a>
-          <a href={data.secondary.href} class="link flex min-h-11 items-center font-semibold">{data.secondary.label}</a>
-        </div>
-      </div>
-      <!-- Der Tiger läuft auf der Kante zur nächsten Fläche -->
-      <Tiger assemble class="block h-auto w-full max-w-[1000px] lg:max-h-[62vh] lg:min-w-0 lg:flex-1" />
-    </div>
+<section class="hero" aria-labelledby="titel">
+  <h1 id="titel">{data.headline[0]} <br>{data.headline[1]}</h1>
+  <p class="hl">{data.text}</p>
+  <div class="hr"><a class="btn" href={data.cta.href}>{data.cta.label}</a></div>
+  <div class="stage">
+    <Picture src={tigerStage} widths={[800, 1200, 2400]} sizes="(max-width: 900px) 190vw, 100vw"
+      formats={['webp']} alt={data.image_alt} loading="eager" fetchpriority="high" />
   </div>
 </section>

@@ -1,8 +1,5 @@
 ---
 import '../styles/globals.css';
-
-// Lokal gehostet über @fontsource, kein Request an Google (DSGVO)
-import '@fontsource-variable/gabarito';
 import data from '../data/content.json';
 
 export interface Props {
@@ -12,6 +9,7 @@ export interface Props {
   ogImage?:    string;
 }
 
+// Schriften liegen lokal in /public/fonts (kein Request an Google, DSGVO)
 const { title, description, canonical, ogImage = data.meta.og_image } = Astro.props;
 const ogUrl = new URL(ogImage, Astro.site).href; // Social-Vorschauen brauchen eine absolute URL
 ---
@@ -21,8 +19,9 @@ const ogUrl = new URL(ogImage, Astro.site).href; // Social-Vorschauen brauchen e
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content={description} />
-  <meta name="theme-color" content="#FF5B1F" />
+  <meta name="theme-color" content="#7A0F45" />
   <link rel="canonical" href={canonical} />
+  <link rel="preload" href="/fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin />
 
   <!-- Open Graph -->
   <meta property="og:title"       content={title} />
@@ -38,27 +37,24 @@ const ogUrl = new URL(ogImage, Astro.site).href; // Social-Vorschauen brauchen e
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image"       content={ogUrl} />
 
-  <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-  <!-- Schema.org: Organization -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Tygar",
-      "url": "https://tygar-digital.de",
-      "email": "tygar-digital@gmail.com",
-      "areaServed": { "@type": "Place", "name": "Köln / Bonn" },
-      "description": "Webdesign für lokale Betriebe.",
-      "serviceType": ["Webdesign", "SEO", "Prozessautomatisierung"]
-    }
-  </script>
+  <!-- Schema.org: Organisation -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    name: data.brand.name,
+    url: data.meta.canonical,
+    email: data.brand.email,
+    areaServed: { '@type': 'Place', name: 'Köln / Bonn' },
+    description: 'Webdesign für lokale Betriebe in Köln und Bonn.',
+    serviceType: ['Webdesign'],
+  })} />
 
   <title>{title}</title>
 </head>
 <body>
-  <a href="#inhalt" class="sr-only z-[60] bg-brand-pine p-4 text-brand-rose focus:not-sr-only focus:fixed">Zum Inhalt springen</a>
+  <a href="#inhalt" class="skip">Zum Inhalt springen</a>
   <slot />
 </body>
 </html>

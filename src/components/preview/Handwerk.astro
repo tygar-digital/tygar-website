@@ -1,0 +1,13 @@
+---
+import handwerk from '../../assets/vorschau/handwerk.webp';
+const { item } = Astro.props;
+---
+<div class="m handwerk" data-branche="handwerk">
+  <img src={handwerk.src} width={handwerk.width} height={handwerk.height} alt="" loading="lazy" decoding="async" />
+  <div class="mn"><b data-n></b><span>{item.links[0]}</span><span>{item.links[1]}</span><span>{item.links[2]}</span></div>
+  <div class="ft">
+    <div class="big" data-n data-max="15" data-k="205"></div>
+    <p>{item.text}</p>
+    <u>{item.button}</u>
+  </div>
+</div>

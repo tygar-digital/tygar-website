@@ -1,0 +1,139 @@
+---
+import Cafe from './preview/Cafe.astro';
+import Salon from './preview/Salon.astro';
+import Handwerk from './preview/Handwerk.astro';
+import Praxis from './preview/Praxis.astro';
+
+const { data } = Astro.props;
+const byId = (id: string) => data.types.find((t: any) => t.id === id);
+const cafe = byId('cafe'), salon = byId('salon'), handwerk = byId('handwerk'), praxis = byId('praxis');
+---
+<section class="try" id="deine" aria-labelledby="deine-titel">
+  <div>
+    <h2 id="deine-titel">{data.heading}</h2>
+    <label class="q" for="n">{data.name_label}</label>
+    <div class="f"><input id="n" maxlength="28" autocomplete="organization" spellcheck="false" placeholder={data.name_placeholder}></div>
+    <fieldset>
+      <legend class="q">{data.type_label}</legend>
+      <div class="chips">
+        {data.types.map((t: any) => (
+          <label>
+            <input type="radio" name="t" value={t.id} data-example={t.example} checked={t.id === 'cafe'} />
+            <span>{t.label}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+    <a class="btn" id="cta" href={data.cta.href}>{data.cta.label}</a>
+    <p class="note">{data.note}</p>
+  </div>
+  <div class="v">
+    <div class="scr" aria-hidden="true">
+      <Cafe item={cafe} />
+      <Salon item={salon} />
+      <Handwerk item={handwerk} />
+      <Praxis item={praxis} />
+    </div>
+  </div>
+</section>
+
+<script>
+  import { brancheAusName, schriftgroesse, type Branche } from '../lib/preview';
+
+  const $ = (q: string, e: ParentNode = document) => Array.from(e.querySelectorAll<HTMLElement>(q));
+  const n = document.getElementById('n') as HTMLInputElement;
+  const fb = document.getElementById('fb') as HTMLInputElement | null;
+  const radios = $('input[name=t]') as HTMLInputElement[];
+  const names: Record<string, string> = {};
+  radios.forEach((r) => (names[r.value] = r.dataset.example ?? ''));
+  const alleBeispiele = Object.values(names);
+
+  let manual = false;   // Branche von Hand gewählt → Erkennung aus
+  let auto = true;      // Vorführung läuft noch / Feld ist unberührt
+  let type: Branche = 'cafe';
+
+  function show(t: string) {
+    type = t as Branche;
+    $('.m').forEach((m) => m.classList.toggle('on', m.classList.contains(t)));
+    radios.forEach((r) => (r.checked = r.value === t));
+  }
+
+  function draw(v: string) {
+    const s = v.trim() || 'Dein Betrieb';
+    $('[data-n]').forEach((e) => {
+      e.textContent = s;
+      if (e.dataset.max) e.style.fontSize = schriftgroesse(s, +e.dataset.max, +e.dataset.k!) + 'cqw';
+    });
+  }
+
+  const z = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+  // Vorführung: tippt vier Beispielnamen, stoppt bei Eingabe
+  async function demo() {
+    for (const t of ['cafe', 'salon', 'handwerk', 'praxis', 'cafe']) {
+      show(t);
+      const nm = names[t];
+      for (let i = 1; i <= nm.length; i++) {
+        if (!auto) return;
+        n.value = nm.slice(0, i);
+        draw(n.value);
+        await z(75);
+      }
+      await z(2300);
+      if (!auto) return;
+    }
+    auto = false;
+  }
+
+  n.addEventListener('focus', () => {
+    if (auto) { auto = false; n.value = ''; draw(''); }
+  });
+
+  n.addEventListener('input', () => {
+    auto = false;
+    draw(n.value);
+    if (!manual) {
+      const b = brancheAusName(n.value);
+      if (b && b !== type) show(b);
+    }
+  });
+
+  radios.forEach((r) =>
+    r.addEventListener('change', () => {
+      manual = true;
+      const war = auto;
+      auto = false;
+      show(r.value);
+      if (war || alleBeispiele.includes(n.value)) {
+        n.value = names[r.value];
+        draw(n.value);
+      }
+    }),
+  );
+
+  // Eingegebener Name geht ins Anfrageformular, Beispielnamen nicht
+  document.getElementById('cta')!.addEventListener('click', () => {
+    if (!auto && n.value && !alleBeispiele.includes(n.value) && fb) fb.value = n.value;
+  });
+
+  const st = new URLSearchParams(location.search);
+  const reduziert = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (st.has('t')) {
+    auto = false;
+    show(st.get('t')!);
+    n.value = st.get('n') || names[st.get('t')!];
+    draw(n.value);
+  } else if (reduziert) {
+    auto = false;
+    show('cafe');
+    n.value = names.cafe;
+    draw(n.value);
+  } else {
+    show('cafe');
+    draw(names.cafe);
+    const o = new IntersectionObserver((e) => {
+      if (e[0].isIntersecting) { o.disconnect(); demo(); }
+    }, { threshold: 0.35 });
+    o.observe(document.querySelector('.v')!);
+  }
+</script>

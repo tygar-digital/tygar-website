@@ -1,15 +1,11 @@
 ---
-import { Image } from 'astro:assets';
 import jan from '../assets/jan.webp';
 const { data } = Astro.props;
 ---
-<section id="jan" class="bg-brand-blush text-brand-pine">
-  <div class="mx-auto grid max-w-[1800px] lg:grid-cols-2">
-    <Image src={jan} alt={data.image_alt} widths={[480, 800]} sizes="(min-width: 1024px) 50vw, 100vw"
-      class="h-[110vw] max-h-[640px] w-full object-cover object-[center_12%] lg:h-full lg:max-h-[820px]" />
-    <div class="flex flex-col justify-center px-5 py-16 sm:px-8 lg:px-20 lg:py-28">
-      <h2 class="text-h2">{data.heading}</h2>
-      {data.paragraphs.map((p: string) => <p class="mt-6 max-w-[48ch] text-lead">{p}</p>)}
-    </div>
+<section class="ab" id="jan" aria-labelledby="jan-titel">
+  <img src={jan.src} width={jan.width} height={jan.height} alt={data.image_alt} loading="lazy" decoding="async" />
+  <div>
+    <h2 id="jan-titel">{data.heading}</h2>
+    {data.paragraphs.map((p: string) => <p>{p}</p>)}
   </div>
 </section>

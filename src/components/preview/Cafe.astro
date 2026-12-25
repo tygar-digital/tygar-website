@@ -1,0 +1,13 @@
+---
+import cafeA from '../../assets/vorschau/cafe-a.webp';
+import cafeB from '../../assets/vorschau/cafe-b.webp';
+const { item } = Astro.props;
+---
+<div class="m cafe" data-branche="cafe">
+  <div class="mn"><b data-n></b><span>{item.links[0]}</span><span>{item.links[1]}</span><span>{item.links[2]}</span></div>
+  <div class="big" data-n data-max="12.5" data-k="112"></div>
+  <p>{item.text}</p>
+  <u>{item.button}</u>
+  <img class="a" src={cafeA.src} width={cafeA.width} height={cafeA.height} alt="" loading="lazy" decoding="async" />
+  <img class="b" src={cafeB.src} width={cafeB.width} height={cafeB.height} alt="" loading="lazy" decoding="async" />
+</div>

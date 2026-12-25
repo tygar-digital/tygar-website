@@ -1,0 +1,14 @@
+---
+// Bild für „Praxis“ fehlt noch (Schritt 5). Übergangsweise der Raum aus der Café-Demo.
+import praxis from '../../assets/vorschau/praxis.webp';
+const { item } = Astro.props;
+---
+<div class="m praxis" data-branche="praxis">
+  <div class="l">
+    <div class="mn"><span>{item.links[0]}</span><span>{item.links[1]}</span><span>{item.links[2]}</span></div>
+    <div class="big" data-n data-max="8.6" data-k="92"></div>
+    <p>{item.text}</p>
+    <u>{item.button}</u>
+  </div>
+  <img src={praxis.src} width={praxis.width} height={praxis.height} alt="" loading="lazy" decoding="async" />
+</div>

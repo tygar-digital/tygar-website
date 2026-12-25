@@ -1,23 +1,14 @@
 ---
 const { data } = Astro.props;
 ---
-<section id="fragen" class="section bg-brand-rose text-brand-pine">
-  <div class="wrap grid gap-10 lg:grid-cols-12 lg:gap-8">
-    <h2 class="text-h2 lg:col-span-5">{data.heading}</h2>
-    <div class="border-b-2 border-brand-pine lg:col-span-7">
-      {data.items.map((f: any) => (
-        <details class="group border-t-2 border-brand-pine">
-          <summary class="flex min-h-[72px] cursor-pointer list-none items-center justify-between gap-6 py-4 text-xl font-semibold leading-snug md:text-2xl">
-            {f.q}
-            <svg class="h-6 w-6 shrink-0 transition-transform duration-200 group-open:rotate-45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 3v18M3 12h18" /></svg>
-          </summary>
-          <p class="max-w-[58ch] pb-7 text-lead">{f.a}</p>
-        </details>
-      ))}
-    </div>
+<section class="fq" id="fragen" aria-labelledby="fragen-titel">
+  <h2 id="fragen-titel">{data.heading}</h2>
+  <div>
+    {data.items.map((it: any, i: number) => (
+      <details open={i === 0}>
+        <summary>{it.q}</summary>
+        <p>{it.a}</p>
+      </details>
+    ))}
   </div>
 </section>
-
-<style>
-  summary::-webkit-details-marker { display: none; }
-</style>

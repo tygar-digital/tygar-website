@@ -1,21 +1,9 @@
 ---
-import { mailto } from '../lib/mail';
-const { brand, footer, cta = true } = Astro.props;
-const social = Object.entries(brand.social).filter(([, url]) => url);
+import Logo from './Logo.astro';
+const { brand, footer } = Astro.props;
 ---
-<footer class="bg-brand-tiger text-brand-pine">
-  <div class="wrap">
-    {cta && (
-      <div class="py-20 md:py-28 lg:py-36">
-        <h2 class="max-w-[17ch] text-hero font-extrabold">{footer.heading}</h2>
-        <a href={mailto} class="btn mt-10">{footer.cta}</a>
-      </div>
-    )}
-    <div class:list={['flex flex-col gap-x-8 gap-y-2 py-6 font-medium md:flex-row md:items-center', { 'border-t-2 border-brand-pine': cta }]}>
-      <span class="md:mr-auto">{footer.copyright}, {brand.location}</span>
-      <a href={`mailto:${brand.email}`} class="link flex min-h-11 items-center">{brand.email}</a>
-      {social.map(([name, url]) => <a href={url as string} target="_blank" rel="noopener noreferrer" class="link flex min-h-11 items-center capitalize">{name}</a>)}
-      {footer.legal_links.map((l: any) => <a href={l.href} class="link flex min-h-11 items-center">{l.label}</a>)}
-    </div>
-  </div>
+<footer>
+  <a class="lg" href="/"><Logo />{brand.name}</a>
+  <span>{brand.location}</span>
+  {footer.legal_links.map((l: any) => <a href={l.href}>{l.label}</a>)}
 </footer>
