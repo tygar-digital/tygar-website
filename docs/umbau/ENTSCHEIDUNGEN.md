@@ -1,0 +1,41 @@
+# Entscheidungen
+
+## Entschieden
+
+| Thema | Entscheidung |
+|---|---|
+| Leitidee | Der Tiger läuft über Beispiel-Websites. Die Website steht im Vordergrund |
+| Zweite Section | Besucher tippt seinen Betrieb ein und sieht eine Beispielseite mit seinem Namen |
+| Aufteilung | Beide Ideen bekommen eine eigene Section, zusammen wirkte es zu voll |
+| Farben | Höchstens drei: Weiß, ein Ton zwischen Weinrot und Flieder, Lemon-Gelb |
+| Hintergrund | Überall gleich weiß, keine farbigen Sections |
+| Wirkung | Modern und eigenständig, aber aufgeräumt |
+| Steuer | Kleinunternehmer nach § 19 UStG. Preise sind Endpreise, „zzgl. MwSt.“ entfällt |
+| Anfrageweg | Formular statt E-Mail-Link |
+| Preisrichtung | Bewusst günstig starten, um zu lernen |
+| Foto | Das vorhandene Foto `src/assets/jan.webp` bleibt |
+| Physiotherapie Nebel | Darf gezeigt werden |
+
+## Noch offen
+
+| Nr. | Frage | Empfehlung | Blockiert |
+|---|---|---|---|
+| O1 | Ist der gesamte Prototyp freigegeben? | – | Schritte 3 bis 9 |
+| O2 | Preise: 290 € einmalig und 29 € im Monat für die ersten fünf Betriebe, danach 490 €. Terminbuchung 90 € und 10 € im Monat | So übernehmen | Go-Live |
+| O3 | Zusagen „monatlich kündbar“ und „zwei Korrekturrunden“ | Übernehmen, wenn sie zum Vertrag passen | Go-Live |
+| O4 | Hosting: Vercel Pro oder Cloudflare Pages? Der Gratistarif von Vercel ist nur für nicht-kommerzielle Seiten gedacht | Cloudflare Pages. Tarifbedingungen vor dem Wechsel nochmals prüfen | Go-Live |
+| O5 | Formulardienst | Formspree, wie in `CLAUDE.md` vorgesehen | Schritt 9 |
+| O6 | Statistik: Plausible oder Umami? | Plausible, weil ohne eigene Technik nutzbar | Schritt 14 |
+| O7 | Mailadresse mit eigener Domain? | Ja, wirkt seriöser als Gmail | Nichts |
+| O8 | Anschrift im Impressum ist Dortmund, geworben wird mit Köln und Bonn. Stimmt die Anschrift noch? | Prüfen | Go-Live |
+| O9 | Kurze schriftliche Bestätigung von Physiotherapie Nebel | Einholen, außerhalb des Repos ablegen | Go-Live |
+
+## Verworfen, nicht wieder vorschlagen
+
+- Gelb-blaues Plakatdesign
+- Orange, Rosa, Tannengrün oder Salbei als Markenfarben
+- Weinrot **und** Flieder zusammen
+- Wechselnde Hintergrundfarben je Section
+- Schaufenster, Ladenstraße und Markisen
+- Namenseingabe direkt im Start
+- Preisrechner mit Zusatzoptionen

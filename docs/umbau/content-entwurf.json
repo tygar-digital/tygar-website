@@ -1,0 +1,259 @@
+{
+  "_hinweis": "Entwurf der neuen Inhalte. In Schritt 4 nach src/data/content.json übernehmen. Preise und Zusagen: Freigabe O2 und O3 offen.",
+  "meta": {
+    "title": "Tygar – Websites für lokale Betriebe in Köln und Bonn",
+    "description": "Webdesign für Cafés, Salons, Praxen und Handwerker rund um Köln und Bonn. Erst der kostenlose Entwurf, dann deine Website. Ab 290 € einmalig und 29 € im Monat.",
+    "og_image": "/images/og-image.png",
+    "canonical": "https://tygar-digital.de"
+  },
+  "brand": {
+    "name": "Tygar",
+    "logo_svg": "/logo.svg",
+    "email": "tygar-digital@gmail.com",
+    "location": "Köln und Bonn"
+  },
+  "nav": {
+    "menu_open": "Menü",
+    "menu_close": "Schließen",
+    "links": [
+      {
+        "label": "Beispiele",
+        "href": "/#beispiele"
+      },
+      {
+        "label": "Ablauf",
+        "href": "/#ablauf"
+      },
+      {
+        "label": "Preise",
+        "href": "/#preise"
+      },
+      {
+        "label": "Über Jan",
+        "href": "/#jan"
+      },
+      {
+        "label": "Fragen",
+        "href": "/#fragen"
+      }
+    ]
+  },
+  "hero": {
+    "headline": [
+      "Du kümmerst dich um deine Kunden.",
+      "Wir uns um deine Website."
+    ],
+    "text": "Websites für Cafés, Salons, Praxen und Handwerksbetriebe rund um Köln und Bonn.",
+    "cta": {
+      "label": "Sieh, wie deine aussähe",
+      "href": "#deine"
+    },
+    "image_alt": "Ein Tiger läuft über drei Bildschirme mit Beispiel-Websites"
+  },
+  "preview": {
+    "heading": "Und jetzt deine.",
+    "name_label": "Wie heißt dein Betrieb?",
+    "name_placeholder": "Name eintippen",
+    "name_fallback": "Dein Betrieb",
+    "type_label": "Was machst du?",
+    "cta": {
+      "label": "Kostenlosen Entwurf anfragen",
+      "href": "#anfrage"
+    },
+    "note": "Beispielansicht. Dein Entwurf wird individuell und ist kostenlos.",
+    "types": [
+      {
+        "id": "cafe",
+        "label": "Café",
+        "example": "Café Lindner",
+        "text": "Kaffee, Kuchen und ein Platz am Fenster.",
+        "button": "Karte ansehen",
+        "links": [
+          "Karte",
+          "Über uns",
+          "Anfahrt"
+        ]
+      },
+      {
+        "id": "salon",
+        "label": "Salon",
+        "example": "Salon Mira",
+        "text": "Schnitt, Farbe und Zeit für dich.",
+        "button": "Termin buchen",
+        "links": [
+          "Leistungen",
+          "Team",
+          "Preise"
+        ]
+      },
+      {
+        "id": "handwerk",
+        "label": "Handwerk",
+        "example": "Tischlerei Brandt",
+        "text": "Sauber gemacht. Pünktlich fertig.",
+        "button": "Angebot anfragen",
+        "links": [
+          "Leistungen",
+          "Referenzen",
+          "Kontakt"
+        ]
+      },
+      {
+        "id": "praxis",
+        "label": "Praxis",
+        "example": "Praxis am Park",
+        "text": "Wir nehmen uns Zeit für deine Gesundheit.",
+        "button": "Termin anfragen",
+        "links": [
+          "Behandlungen",
+          "Team",
+          "Kontakt"
+        ]
+      }
+    ]
+  },
+  "demos": {
+    "heading": "Schau dich um.",
+    "note": "Die ersten drei Betriebe sind ausgedacht, die Websites funktionieren.",
+    "items": [
+      {
+        "id": "cafe",
+        "title": "Café Sosta",
+        "text": "Dunkel und ruhig, mit Speisekarte und Galerie.",
+        "url": "/showcase/cafe/index.html",
+        "real": false
+      },
+      {
+        "id": "elektriker",
+        "title": "Elektro Schuster",
+        "text": "Leistungen, Referenzen und schnelle Hilfe im Notfall.",
+        "url": "/showcase/elektriker/index.html",
+        "real": false
+      },
+      {
+        "id": "friseur",
+        "title": "Salon Bella",
+        "text": "Preisliste, Team und Terminbuchung.",
+        "url": "/showcase/friseur/index.html",
+        "real": false
+      },
+      {
+        "id": "physio",
+        "title": "Physiotherapie Nebel",
+        "text": "Echte Praxis in Gangelt, mit allen 17 Leistungen.",
+        "url": "/showcase/physio/index.html",
+        "real": true
+      }
+    ]
+  },
+  "process": {
+    "heading": "In drei Wochen online.",
+    "steps": [
+      {
+        "when": "30 Minuten",
+        "title": "Wir reden",
+        "text": "Du erzählst, was dein Betrieb macht und was die Website können soll."
+      },
+      {
+        "when": "Woche 1",
+        "title": "Du siehst den Entwurf",
+        "text": "Live im Browser. Gefällt er dir nicht, zahlst du nichts."
+      },
+      {
+        "when": "Woche 2 und 3",
+        "title": "Ich baue",
+        "text": "Du bekommst Zwischenstände und sagst, was anders werden soll."
+      },
+      {
+        "when": "Danach",
+        "title": "Ich bleibe dran",
+        "text": "Neue Öffnungszeiten? Eine Nachricht reicht."
+      }
+    ]
+  },
+  "pricing": {
+    "heading": "Klein anfangen, klein zahlen.",
+    "text": "Tygar ist neu. Deshalb zahlen die ersten fünf Betriebe weniger. Dafür möchte ich ehrliches Feedback und deine Website als Beispiel zeigen dürfen.",
+    "items": [
+      {
+        "price": "290 €",
+        "unit": "einmalig",
+        "highlight": true,
+        "includes": [
+          "Eigenes Design, kein Baukasten",
+          "Eine Seite mit allem, was Kunden suchen",
+          "Kontaktformular",
+          "Zwei Korrekturrunden"
+        ]
+      },
+      {
+        "price": "29 €",
+        "unit": "im Monat, monatlich kündbar",
+        "highlight": false,
+        "includes": [
+          "Hosting und Domain",
+          "Updates und Sicherheit",
+          "Kleine Änderungen, etwa Öffnungszeiten",
+          "Direkter Draht zu mir"
+        ]
+      }
+    ],
+    "note": "Terminbuchung dazu: 90 € einmalig und 10 € im Monat. Alles Endpreise. Als Kleinunternehmer berechne ich keine Umsatzsteuer (§ 19 UStG)."
+  },
+  "about": {
+    "heading": "Hallo, ich bin Jan.",
+    "paragraphs": [
+      "In kleinen Betrieben bleibt die eigene Website oft liegen. Deshalb habe ich Tygar gegründet.",
+      "Ich komme aus der Wirtschaftsinformatik und der Digitalberatung. Du sprichst immer direkt mit mir, vom ersten Gespräch bis zur neuen Öffnungszeit."
+    ],
+    "image_alt": "Jan, Gründer von Tygar"
+  },
+  "faq": {
+    "heading": "Noch Fragen?",
+    "items": [
+      {
+        "q": "Was, wenn mir der Entwurf nicht gefällt?",
+        "a": "Dann zahlst du nichts. Erst wenn du zufrieden bist, baue ich deine Website."
+      },
+      {
+        "q": "Muss ich mich mit Technik auskennen?",
+        "a": "Nein. Du erzählst von deinem Betrieb, den Rest übernehme ich."
+      },
+      {
+        "q": "Ich habe schon eine Website. Geht das auch?",
+        "a": "Ja. Ich übernehme Texte, Bilder und deine Domain, soweit sie noch passen. Deine E-Mail-Adressen laufen weiter."
+      },
+      {
+        "q": "Was brauchst du von mir?",
+        "a": "Einen Namen, ein paar Stichworte und am besten echte Fotos. Beim Text helfe ich dir."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Zeig mir deinen Betrieb.",
+    "text": "Ich melde mich persönlich und baue dir einen kostenlosen Entwurf.",
+    "business_label": "Betrieb",
+    "contact_label": "Mail oder Telefon",
+    "message_label": "Was soll ich wissen?",
+    "optional": "(optional)",
+    "cta": "Kostenlosen Entwurf anfragen",
+    "privacy": "Deine Angaben nutze ich nur für die Antwort. Mehr im Datenschutz.",
+    "error_business": "Wie heißt dein Betrieb?",
+    "error_contact": "Wie erreiche ich dich? Mail oder Telefon reicht.",
+    "error_send": "Das hat nicht geklappt. Schreib mir bitte direkt eine Mail.",
+    "success_heading": "Danke, {betrieb} ist angekommen.",
+    "success_text": "Ich melde mich bei dir."
+  },
+  "footer": {
+    "legal_links": [
+      {
+        "label": "Impressum",
+        "href": "/impressum"
+      },
+      {
+        "label": "Datenschutz",
+        "href": "/datenschutz"
+      }
+    ]
+  }
+}

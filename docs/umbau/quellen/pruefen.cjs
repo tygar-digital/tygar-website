@@ -1,0 +1,17 @@
+// Prüft den Prototyp und erstellt die Referenzbilder. Aufruf: node pruefen.cjs [URL]  (braucht Playwright)
+// Ohne URL wird referenz/prototyp.html geprüft. Mit URL lässt sich später die echte Seite messen,
+// sofern sie dieselben IDs nutzt. Bilder entstehen nur ohne URL.
+const {chromium}=require('playwright'),path=require('path');
+const R=path.join(__dirname,'../referenz'),live=process.argv[2],U=live||'file://'+path.join(R,'prototyp.html');
+const NAMEN=['Ö','Bo','Café Lindner','Salon Mira','Tischlerei Brandt','Praxis am Park','Haarstudio Schmitz-Müller','Müller & Söhne','Donaudampfschifffahrt','Physiotherapiezentrum Köln','Dr. med. Weiß','ÄÖÜ ßäöü','Elektro Kaya','La Vie en Rose','Bäckerei Großmann','1000 & 1 Haar','Zahnarztpraxis Dr. Yıldız','WWWWWWWWWWWWWWWWWWWWWWWWWWWW','Kfz-Meisterbetrieb Schneider','<b>Test</b>'];
+const TEILE=[['.hero','1-start'],['#deine','2-deine'],['#beispiele','3-beispiele'],['#ablauf','4-ablauf'],['#preise','5-preise'],['#jan','6-jan'],['#fragen','7-fragen'],['#anfrage','8-anfrage']];
+let fehler=0;const ok=(b,t)=>{if(!b)fehler++;console.log((b?'ok      ':'FEHLER  ')+t)};
+(async()=>{const b=await chromium.launch();
+const auf=async(w,h,d=1)=>{const p=await b.newPage({viewport:{width:w,height:h},deviceScaleFactor:d});p.on('pageerror',e=>ok(false,w+' '+e.message));await p.goto(U+'?t=cafe');await p.waitForTimeout(900);return p};
+await Promise.all([
+ ...[320,390,820,1280,1440,1920].map(async w=>{const p=await auf(w,w<500?844:900);ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`kein seitliches Scrollen bei ${w}px`)}),
+ ...[1440,390].map(async w=>{const p=await auf(w,900);const r=await p.evaluate(async N=>{const n=document.getElementById('n'),x=[];for(const t of['cafe','salon','handwerk','praxis']){const q=document.querySelector(`input[name=t][value=${t}]`);q.checked=true;q.dispatchEvent(new Event('change',{bubbles:true}));for(const s of N){n.value=s;n.dispatchEvent(new Event('input',{bubbles:true}));const m=document.querySelector('.m.'+t),g=m.querySelector('.big'),k=g.getBoundingClientRect(),z=m.getBoundingClientRect(),rg=document.createRange();rg.selectNodeContents(g);const c=rg.getBoundingClientRect();if(g.textContent!==s)x.push(t+': Text falsch: '+s);if(c.right>k.right+2||c.right>z.right||c.top<z.top||c.bottom>z.bottom)x.push(`${t}: "${s}" läuft über`);const u=m.querySelector('u').getBoundingClientRect();if(u.bottom>z.bottom||u.top<z.top)x.push(`${t}: Button abgeschnitten bei "${s}"`)}}return x},NAMEN);ok(!r.length,`${NAMEN.length} Namen in 4 Designs bei ${w}px`+(r.length?'\n          '+r.join('\n          '):''))}),
+ (async()=>{const p=await auf(1440,900);await p.click('#n');await p.fill('#n','Elektro Kaya');ok((await p.getAttribute('.m.on','class')).includes('handwerk'),'Branche wird am Namen erkannt');await p.click('#cta');ok(await p.inputValue('#fb')==='Elektro Kaya','Name landet im Formular');await p.click('form .btn');ok(!!(await p.textContent('.err')),'fehlender Kontakt wird gemeldet');ok(await p.inputValue('#fb')==='Elektro Kaya','Eingabe bleibt bei Fehler erhalten')})(),
+ (async()=>{const p=await auf(390,844);await p.click('.mb');ok(await p.isVisible('.nv a'),'Handymenü öffnet')})(),
+ ...(live?[]:[[1440,900,1.5,'rechner'],[390,844,2,'handy']].map(async([w,h,d,o])=>{const p=await auf(w,h,d);for(const[s,n]of TEILE){await p.locator(s).screenshot({path:path.join(R,`${n}-${o}.jpg`),type:'jpeg',quality:86})}}))
+]);await b.close();console.log(fehler?`\n${fehler} Fehler`:'\nAlles ok');process.exit(fehler?1:0)})()
