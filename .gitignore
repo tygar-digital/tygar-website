@@ -18,6 +18,8 @@ dist/
 .vscode/
 .idea/
 
-# Claude Code
-.claude/
+# Claude Code (Rollen und Abläufe werden geteilt, persönliche Einstellungen nicht)
+.claude/*
+!.claude/agents/
+!.claude/skills/
 .github/
