@@ -1,5 +1,16 @@
 # Arbeitsanweisung – Website-Erstellung für Kunden
 
+## Aktueller Stand (zuerst lesen, 25.12.2026)
+
+- **Live (`main`):** altes Design in Teal und Creme. Daran nichts mehr bauen.
+- **In Arbeit:** neues Design mit Tiger, Weiß, Beere und Lemon auf dem Branch `claude/nifty-bohr-nc3oj0`. Er vereint `claude/umbau-umsetzung` und `claude/exciting-gates-kzblrk`. Alle Arbeit an der Website baut darauf auf.
+- **Plan und Entscheidungen:** `docs/umbau/README.md` auf diesem Branch.
+- **Vor jeder Änderung:** `git fetch` und nach neueren Ständen auf anderen Branches schauen. Bei Widerspruch Jan fragen.
+
+Nach dem Go-Live diesen Abschnitt löschen.
+
+---
+
 **Digitalagentur Tygar · Internes Dokument · Optimiert für Claude Cowork**
 
 ---
