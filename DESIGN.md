@@ -41,7 +41,8 @@ Nur in der Vorschau: Gloock (Café), Familjen Grotesk (Café, Handwerk, Praxis),
 |---|---|
 | Vorschau wechselt Design | Neues Design schiebt sich in 0,6 s von oben auf |
 | Vorführung | Tippt vier Beispielnamen, startet erst sichtbar, stoppt bei Klick ins Feld |
-| Tiger im Ablauf | Läuft beim Scrollen die Linie entlang |
+| Tiger im Start | Steht still |
+| Tiger im Ablauf | Geht beim Scrollen die Linie entlang, nur von links nach rechts, in eigenem Tempo. Pfoten rutschen nicht |
 | Beispiele | Gewählte Website scrollt langsam |
 
 Bei `prefers-reduced-motion` entfällt alles davon, der Endzustand ist sofort da.
@@ -65,4 +66,4 @@ Du-Form, kurze Sätze, konkrete Angaben. „Ich“, wenn Jan handelt. Keine erfu
 
 ## Bilder
 
-3D-Szene und Tiger sind vorab gerendert (`quellen/szene.py`). Fotos zeigen möglichst echte Betriebe. Für die Vorschau „Praxis“ fehlt noch ein passendes Bild, der Prototyp zeigt dort einen Raum aus der Café-Demo.
+Die Bildschirme im Start stehen per CSS-Perspektive im Bogen, der Tiger ist eine Vektorgrafik. Fotos zeigen möglichst echte Betriebe. Für die Vorschau „Praxis“ fehlt noch ein passendes Bild, der Prototyp zeigt dort einen Raum aus der Café-Demo.

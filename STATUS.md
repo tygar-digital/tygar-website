@@ -23,6 +23,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 | Nr. | Punkt | Blockiert Go-Live |
 |---|---|---|
 | – | „Und jetzt deine.“ auf echtem iPhone und Android testen: Bleibt die Vorschau bei offener Tastatur sichtbar? | ja |
+| – | Neuen Start und laufenden Tiger im Ablauf in der Vorschau ansehen und bestätigen | ja |
 | O2, O3 | Preise, „monatlich kündbar“, „zwei Korrekturrunden“ | ja |
 | O4 | Hosting: Cloudflare Pages oder Vercel Pro | ja |
 | O5 | Formspree-Konto anlegen. Bis dahin verschickt das Formular nichts | ja |
@@ -47,6 +48,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 
 | Datum | Was |
 |---|---|
+| 25.12.2026 | Start wie im Originalvorschlag: drei Websites im Bogen, Tiger steht. Tiger im Ablauf läuft mit neuer Gehbewegung |
 | 25.12.2026 | Jan hat das neue Design freigegeben (O1) |
 | 25.12.2026 | Diese Datei angelegt. Zusammengeführten Stand geprüft und neu gemessen. Datenschutz: Schriften und Formularfelder berichtigt. Neun tote Sprunglinks in den Demos behoben. Startbilder verkleinert, Ladegewicht wieder unter der Grenze |
 | 25.12.2026 | Beide Umbau-Branches zusammengeführt. Friseur-Demo ohne fremde Server, doppelte Rechtsseiten entfernt |

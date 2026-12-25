@@ -19,7 +19,7 @@
 3. `DESIGN.md` in diesem Ordner
 4. `UMBAUPLAN.md`
 
-Ausnahme: Der Start weicht vom Prototyp ab. Drei scharfe Bildschirme und ein flacher, laufender Tiger ersetzen die 3D-Szene. Von Jan am 25.12.2026 freigegeben.
+Ausnahme: Der Start weicht vom Prototyp ab. Die Anordnung im Bogen ist gleich, wird aber im Browser statt als fertiges 3D-Bild erzeugt, damit die Websites scharf bleiben. Der Tiger ist flach und steht still. Im Ablauf läuft er mit echter Gehbewegung (`src/lib/tiger-gang.ts`).
 
 ## Skripte
 

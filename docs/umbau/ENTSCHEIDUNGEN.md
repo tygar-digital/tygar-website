@@ -15,7 +15,8 @@
 | Preisrichtung | Bewusst günstig starten, um zu lernen |
 | Foto | Das vorhandene Foto `src/assets/jan.webp` bleibt |
 | Physiotherapie Nebel | Darf gezeigt werden |
-| Design (O1) | Am 25.12.2026 von Jan freigegeben, wie in der Vorschau gebaut. Im Start gilt der flache, laufende Tiger mit drei scharfen Bildschirmen statt der 3D-Szene |
+| Design (O1) | Am 25.12.2026 von Jan freigegeben, wie in der Vorschau gebaut. Danach von Jan präzisiert: siehe nächste Zeile |
+| Start und Ablauf | Im Start steht der Tiger still. Die drei Websites stehen im leichten Bogen, Elektriker vorn, Café und Friseur angeschrägt dahinter. Gelaufen wird nur im Ablauf, von links nach rechts |
 
 ## Noch offen
 

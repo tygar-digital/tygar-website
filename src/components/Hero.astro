@@ -12,17 +12,11 @@ const { data } = Astro.props;
   <p class="hl">{data.text}</p>
   <div class="hr"><a class="btn" href={data.cta.href}>{data.cta.label}</a></div>
 
-  <!-- Drei Bildschirme als scharfe Bilder, der Tiger läuft über den mittleren -->
+  <!-- Drei Bildschirme im leichten Bogen: der mittlere vorn, die äußeren per CSS-Perspektive dahinter -->
   <div class="scene" role="img" aria-label={data.image_alt}>
-    <div class="frame f-links"><Picture src={screenCafe} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={70} alt="" loading="eager" /></div>
-    <div class="frame f-mitte"><Picture src={screenElektriker} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={70} alt="" loading="eager" /></div>
-    <div class="frame f-rechts"><Picture src={screenFriseur} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={70} alt="" loading="eager" /></div>
+    <div class="frame f-links"><Picture src={screenCafe} widths={[480, 800, 1100]} sizes="(max-width: 900px) 70vw, 37vw" formats={['webp']} quality={72} alt="" loading="eager" /></div>
+    <div class="frame f-mitte"><Picture src={screenElektriker} widths={[480, 800, 1100]} sizes="(max-width: 900px) 86vw, 42vw" formats={['webp']} quality={72} alt="" loading="eager" /></div>
+    <div class="frame f-rechts"><Picture src={screenFriseur} widths={[480, 800, 1100]} sizes="(max-width: 900px) 70vw, 37vw" formats={['webp']} quality={72} alt="" loading="eager" /></div>
     <div class="tiger-wrap"><Tiger label={data.image_alt} /></div>
   </div>
 </section>
-
-<script>
-  // Reduzierte Bewegung: Gangzyklus anhalten
-  const svg = document.querySelector('.tiger') as SVGSVGElement | null;
-  if (svg && matchMedia('(prefers-reduced-motion: reduce)').matches) svg.pauseAnimations();
-</script>

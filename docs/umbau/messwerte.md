@@ -7,12 +7,12 @@ Gleiche Methode wie unten, lokaler Server mit gzip, drei Läufe, Median.
 | Kennzahl | Wert | Grenze |
 |---|---|---|
 | Tempo, Barrierefreiheit, Best Practices, SEO | je 100 | ab 90 / 95 |
-| LCP | 0,75 s | unter 2,5 s |
+| LCP | 1,20 s | unter 2,5 s |
 | CLS | 0 | unter 0,1 |
-| Übertragene Daten | 587 KB | unter 600 KB |
+| Übertragene Daten | 477 KB | unter 600 KB |
 
-- LCP ist besser als unten, weil der Start seit `d43f425` drei kleine Screenshots und einen Vektor-Tiger statt eines großen 3D-Bilds zeigt. Das größte Element ist jetzt Text.
-- Vor der Verkleinerung der Startbilder (Qualität 80 auf 70) waren es 615 KB.
+- LCP ist besser als unten, weil der Start drei zugeschnittene Screenshots und einen Vektor-Tiger statt eines großen 3D-Bilds zeigt.
+- Zwischenstand am selben Tag vor dem Zuschnitt der Startbilder: 615 KB, dann 587 KB.
 - Linkprüfung über alle 18 Seiten samt Demos: kein toter Link, keine Cookies, beim Laden keine fremden Server.
 
 Die Werte unten gelten für den alten Start und sind nur noch Verlauf.

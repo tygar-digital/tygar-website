@@ -1,11 +1,12 @@
 ---
-import tiger from '../assets/hero/tiger-ablauf.webp';
+import { gang, BREITE } from '../lib/tiger-gang';
 const { data } = Astro.props;
+const pose = gang(0.04);
 ---
 <section class="way" id="ablauf" aria-labelledby="ablauf-titel">
   <h2 id="ablauf-titel">{data.heading}</h2>
   <div class="path">
-    <img id="walk" src={tiger.src} width={tiger.width} height={tiger.height} alt="" loading="lazy" decoding="async" />
+    <svg id="walk" viewBox={`0.4 6.6 ${BREITE} 28.5`} aria-hidden="true">{pose.map((d) => <path d={d} />)}</svg>
   </div>
   <ol>
     {data.steps.map((s: any) => (
@@ -19,17 +20,47 @@ const { data } = Astro.props;
 </section>
 
 <script>
-  // Der Tiger läuft beim Scrollen die Linie entlang (nur ohne reduzierte Bewegung)
-  const w = document.getElementById('walk') as HTMLImageElement;
-  const pa = w.parentElement as HTMLElement;
-  const reduziert = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function wk() {
-    const r = pa.getBoundingClientRect();
+  // Das Scrollen gibt das Ziel vor, der Tiger geht im eigenen Tempo dorthin, immer von links nach rechts.
+  // Der Schritt hängt am zurückgelegten Weg: Die Pfoten rutschen nicht, und wer steht, bewegt die Beine nicht.
+  import { gang, SCHRITT, BREITE } from '../lib/tiger-gang';
+
+  const TEMPO = 2.2; // höchstens Schrittzyklen pro Sekunde
+  const w = document.getElementById('walk') as unknown as SVGSVGElement;
+  const bahn = w.parentElement as HTMLElement;
+  const pfade = Array.from(w.querySelectorAll('path'));
+
+  let x = 0, v = 0, zuletzt = 0, laeuft = false, sichtbar = false;
+
+  function bild(zeit: number) {
+    const dt = Math.min(0.05, (zeit - zuletzt) / 1000 || 0.016);
+    zuletzt = zeit;
+    const r = bahn.getBoundingClientRect(), breite = w.clientWidth;
+    const zyklus = (SCHRITT * breite) / BREITE, ende = r.width - breite;
     const p = Math.max(0, Math.min(1, (innerHeight * 0.92 - r.bottom) / (innerHeight * 0.62)));
-    w.style.transform = 'translateX(' + p * (r.width - w.offsetWidth) + 'px)';
+    x = Math.min(x, ende);
+    const rest = Math.max(0, p * ende - x);
+    // Sanft anlaufen und auslaufen
+    v += (Math.min(TEMPO * zyklus, rest * 3) - v) * Math.min(1, dt * 6);
+    x = Math.min(ende, x + v * dt);
+    w.style.transform = `translateX(${x}px)`;
+    gang(0.04 + x / zyklus).forEach((d, i) => pfade[i].setAttribute('d', d));
+    laeuft = sichtbar && (rest > 0.5 || v > 1);
+    if (laeuft) requestAnimationFrame(bild); else v = 0;
   }
-  if (!reduziert) {
-    addEventListener('scroll', wk, { passive: true });
-    wk();
+  function los() {
+    if (laeuft || !sichtbar) return;
+    laeuft = true;
+    zuletzt = performance.now();
+    requestAnimationFrame(bild);
+  }
+
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => {
+      sichtbar = e.isIntersecting;
+      // Wer wieder von oben kommt, sieht den Weg noch einmal
+      if (!sichtbar && e.boundingClientRect.top > 0) { x = 0; v = 0; }
+      los();
+    }).observe(bahn);
+    addEventListener('scroll', los, { passive: true });
   }
 </script>
