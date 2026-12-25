@@ -1,92 +1,21 @@
 ---
-import fs from 'node:fs';
-import path from 'node:path';
-const { brand, footer } = Astro.props;
-const logoPath = path.join(process.cwd(), 'public', brand.logo_svg);
-const logoSvg = fs.readFileSync(logoPath, 'utf-8');
+import { mailto } from '../lib/mail';
+const { brand, footer, cta = true } = Astro.props;
+const social = Object.entries(brand.social).filter(([, url]) => url);
 ---
-<footer class="bg-[#0C1425]">
-
-  {/* Mini-CTA Bar */}
-  {footer.cta && (
-    <div class="border-b border-white/10">
-      <div class="max-w-[1160px] mx-auto px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
-        <h3 class="font-sans font-extrabold text-white text-center sm:text-left" style="font-size:clamp(1.25rem,2.5vw,1.6rem)">
-          {footer.cta.heading}
-        </h3>
-        <a href={footer.cta.href}
-          class="inline-flex items-center justify-center px-7 py-3.5 rounded-full font-sans font-bold text-sm no-underline flex-shrink-0"
-          style="background:#5EEAD4;color:#0C1425;box-shadow:0 4px 14px rgba(94,234,212,0.35);transition:background 200ms ease,transform 200ms ease">
-          {footer.cta.label}
-        </a>
+<footer class="bg-brand-tiger text-brand-pine">
+  <div class="wrap">
+    {cta && (
+      <div class="py-20 md:py-28 lg:py-36">
+        <h2 class="max-w-[17ch] text-hero font-extrabold">{footer.heading}</h2>
+        <a href={mailto} class="btn mt-10">{footer.cta}</a>
       </div>
-    </div>
-  )}
-
-  {/* Bottom Bar */}
-  <div class="max-w-[1160px] mx-auto px-8 py-8">
-    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-
-      {/* Logo + Contact Info */}
-      <div class="flex flex-col sm:flex-row items-center gap-5">
-        <a href="#" class="flex items-center gap-2.5 no-underline">
-          <span class="footer-logo-svg" set:html={logoSvg} aria-label={brand.name + ' Logo'}></span>
-          <span class="font-sans font-bold text-lg tracking-tight text-white">{brand.name}</span>
-        </a>
-        <div class="flex items-center gap-4 text-xs font-sans text-white/70">
-          {brand.location && (
-            <span class="flex items-center gap-1.5">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              {brand.location}
-            </span>
-          )}
-          {brand.email && (
-            <a href={`mailto:${brand.email}`} class="flex items-center gap-1.5 text-white/70 hover:text-white transition-colors no-underline">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              {brand.email}
-            </a>
-          )}
-        </div>
-      </div>
-
-      {/* Legal + Social */}
-      <div class="flex items-center gap-5 flex-wrap justify-center">
-        {footer.legal_links.map((l: any) => (
-          <a href={l.href} class="text-xs font-sans text-white/70 transition-colors hover:text-white no-underline">
-            {l.label}
-          </a>
-        ))}
-        {brand.social?.linkedin && brand.social.linkedin !== '#' && (
-          <a href={brand.social.linkedin} target="_blank" rel="noopener noreferrer"
-            class="text-xs font-sans text-white/70 transition-colors hover:text-white no-underline">
-            LinkedIn
-          </a>
-        )}
-        {brand.social?.instagram && brand.social.instagram !== '#' && (
-          <a href={brand.social.instagram} target="_blank" rel="noopener noreferrer"
-            class="text-xs font-sans text-white/70 transition-colors hover:text-white no-underline">
-            Instagram
-          </a>
-        )}
-      </div>
-    </div>
-
-    {/* Copyright */}
-    <div class="mt-6 pt-6 border-t border-white/10 text-center">
-      <span class="text-xs font-sans text-white/60">{footer.copyright}</span>
+    )}
+    <div class:list={['flex flex-col gap-x-8 gap-y-2 py-6 font-medium md:flex-row md:items-center', { 'border-t-2 border-brand-pine': cta }]}>
+      <span class="md:mr-auto">{footer.copyright}, {brand.location}</span>
+      <a href={`mailto:${brand.email}`} class="link flex min-h-11 items-center">{brand.email}</a>
+      {social.map(([name, url]) => <a href={url as string} target="_blank" rel="noopener noreferrer" class="link flex min-h-11 items-center capitalize">{name}</a>)}
+      {footer.legal_links.map((l: any) => <a href={l.href} class="link flex min-h-11 items-center">{l.label}</a>)}
     </div>
   </div>
 </footer>
-
-<style>
-  .footer-logo-svg {
-    display: inline-flex;
-    color: #FFFFFF;
-    height: 32px;
-    width: auto;
-  }
-  .footer-logo-svg :global(svg) {
-    height: 32px;
-    width: auto;
-  }
-</style>

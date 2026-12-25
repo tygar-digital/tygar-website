@@ -1,122 +1,30 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./src/**/*.{astro,html,js,ts,jsx,tsx}'],
+  content: ['./src/**/*.{astro,html,js,ts}'],
   theme: {
-    container: {
-      center: true,
-      padding: "2rem",
-      screens: {
-        "2xl": "1400px",
-      },
-    },
     extend: {
       colors: {
         brand: {
-          bg:        '#FAF8F2',
-          surface:   '#FAF8F2',
-          glass:     '#FFFFFF',
-          border:    '#EAE6DC',
-          heading:   '#0C1425',
-          text:      '#374151',
-          muted:     '#6B7280',
-          secondary: '#374151',
-          primary:         '#0F766E',
-          'primary-light': '#CCFBF1',
-          'primary-bright':'#5EEAD4',
-          'primary-dark':  '#134E4A',
-          'primary-mid':   '#0D9488',
-          dark:      '#0C1425',
-          navy:      '#0C1425',
-          'navy-light': '#162038',
-        },
-        border:      "hsl(var(--border))",
-        input:       "hsl(var(--input))",
-        ring:        "hsl(var(--ring))",
-        background:  "hsl(var(--background))",
-        foreground:  "hsl(var(--foreground))",
-        primary: {
-          DEFAULT:    "hsl(var(--primary))",
-          foreground: "hsl(var(--primary-foreground))",
-        },
-        secondary: {
-          DEFAULT:    "hsl(var(--secondary))",
-          foreground: "hsl(var(--secondary-foreground))",
-        },
-        destructive: {
-          DEFAULT:    "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))",
-        },
-        muted: {
-          DEFAULT:    "hsl(var(--muted))",
-          foreground: "hsl(var(--muted-foreground))",
-        },
-        accent: {
-          DEFAULT:    "hsl(var(--accent))",
-          foreground: "hsl(var(--accent-foreground))",
-        },
-        popover: {
-          DEFAULT:    "hsl(var(--popover))",
-          foreground: "hsl(var(--popover-foreground))",
-        },
-        card: {
-          DEFAULT:    "hsl(var(--card))",
-          foreground: "hsl(var(--card-foreground))",
+          tiger:   '#FF5B1F', // Orange: Hero, Preisfeld, Abschluss
+          rose:    '#F6C6D6', // Rosa: helle Hauptfläche
+          blush:   '#FBE6EC', // helles Rosa: Lesestrecken
+          pine:    '#08261F', // Tannengrün: Text und dunkle Flächen
+          heading: '#08261F',
+          text:    '#1D3A32',
+          muted:   '#45594F',
+          border:  'rgba(8, 38, 31, 0.22)',
         },
       },
       fontFamily: {
-        sans:         ['Plus Jakarta Sans Variable', 'system-ui', 'sans-serif'],
-        handwritten:  ['Kalam', 'cursive'],
-        'serif-accent': ['Instrument Serif', 'serif'],
+        sans: ['Gabarito Variable', 'system-ui', 'sans-serif'],
       },
       fontSize: {
-        'display': ['clamp(3rem, 7vw, 6rem)',    { lineHeight: '1.05', letterSpacing: '-0.02em' }],
-        'h2':      ['clamp(2rem, 4vw, 3.25rem)', { lineHeight: '1.1',  letterSpacing: '-0.02em' }],
+        hero:  ['clamp(2.7rem, 6.05vw, 5.9rem)', { lineHeight: '0.98', letterSpacing: '-0.03em' }],
+        h2:    ['clamp(2.3rem, 4.8vw, 4.25rem)', { lineHeight: '1', letterSpacing: '-0.025em' }],
+        h3:    ['clamp(1.5rem, 2.2vw, 2rem)',    { lineHeight: '1.1', letterSpacing: '-0.015em' }],
+        lead:  ['clamp(1.15rem, 1.5vw, 1.4rem)', { lineHeight: '1.45' }],
       },
-      borderRadius: {
-        'card': '12px',
-        lg: "var(--radius)",
-        md: "calc(var(--radius) - 2px)",
-        sm: "calc(var(--radius) - 4px)",
-      },
-      boxShadow: {
-        'card':         '0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.03)',
-        'card-hover':   '0 10px 25px rgba(0,0,0,0.08)',
-        'glow-teal':    '0 4px 20px rgba(15,118,110,0.25)',
-      },
-      animation: {
-        'marquee':  'marqueeScroll 32s linear infinite',
-        'pulse-dot':'pulseDot 2s ease infinite',
-        'badge-in': 'badgeIn 0.7s ease both',
-      },
-      keyframes: {
-        marqueeScroll: {
-          from: { transform: 'translateX(0)' },
-          to:   { transform: 'translateX(-50%)' },
-        },
-        pulseDot: {
-          '0%,100%': { opacity: '1', transform: 'scale(1)' },
-          '50%':     { opacity: '0.5', transform: 'scale(0.7)' },
-        },
-        badgeIn: {
-          from: { opacity: '0', transform: 'translateY(12px)' },
-          to:   { opacity: '1', transform: 'translateY(0)' },
-        },
-        fadeInUp: {
-          from: { opacity: '0', transform: 'translateY(24px)' },
-          to:   { opacity: '1', transform: 'translateY(0)' },
-        },
-        fadeInScale: {
-          from: { opacity: '0', transform: 'scale(0.95)' },
-          to:   { opacity: '1', transform: 'scale(1)' },
-        },
-        drawLine: {
-          from: { 'stroke-dashoffset': '100%' },
-          to:   { 'stroke-dashoffset': '0' },
-        },
-      },
+      maxWidth: { page: '1480px' },
     },
   },
-  plugins: [
-    require("tailwindcss-animate"),
-  ],
 };

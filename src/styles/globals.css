@@ -3,79 +3,37 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
-    --background: 43 43% 97%;
-    --foreground: 220 26% 14%;
-    --card: 0 0% 100%;
-    --card-foreground: 220 26% 14%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 220 26% 14%;
-    --primary: 175 77% 26%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 220 9% 46%;
-    --secondary-foreground: 0 0% 100%;
-    --muted: 43 43% 97%;
-    --muted-foreground: 220 9% 46%;
-    --accent: 175 77% 26%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 100%;
-    --border: 40 25% 89%;
-    --input: 40 25% 89%;
-    --ring: 175 77% 26%;
-    --radius: 0.5rem;
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-brand-rose font-sans text-brand-text antialiased; font-size: 1.125rem; line-height: 1.55; }
+  h1, h2, h3 { @apply font-bold text-balance; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+  ::selection { background: #08261F; color: #F6C6D6; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-page px-5 sm:px-8 lg:px-12; }
+  .section { @apply py-20 md:py-28 lg:py-36; }
+
+  /* Button im Schnitt der Tiger-Splitter. Die Form liegt auf ::before,
+     damit der Fokusrahmen nicht mit abgeschnitten wird. */
+  .btn {
+    @apply relative isolate inline-flex min-h-[56px] items-center justify-center px-8 py-3 text-center text-lg font-semibold leading-tight no-underline;
+    color: var(--btn-fg, #F6C6D6);
   }
-
-  * {
-    @apply border-border;
+  .btn::before {
+    content: '';
+    position: absolute; inset: 0; z-index: -1;
+    background: var(--btn-bg, #08261F);
+    clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+    transition: clip-path 220ms cubic-bezier(.2,.8,.2,1);
   }
+  .btn:hover::before { clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 100%, 10px 100%); }
 
-  .font-serif-accent {
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
-}
-
-/* Gradient accent utilities — subtle, tone-on-tone teal */
-.gradient-divider {
-  background: linear-gradient(90deg, #0D9488, #0F766E);
-  width: 48px;
-  height: 2px;
-}
-
-.gradient-btn-hover {
-  transition: background 0.3s ease;
-}
-.gradient-btn-hover:hover {
-  background: linear-gradient(135deg, #134E4A, #0F766E) !important;
-}
-
-.gradient-border-hover {
-  position: relative;
-  transition: border-color 0.3s ease;
-}
-.gradient-border-hover::before {
-  content: '';
-  position: absolute;
-  inset: -1px;
-  border-radius: inherit;
-  padding: 1px;
-  background: linear-gradient(135deg, #0D9488, #0F766E);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  pointer-events: none;
-}
-.gradient-border-hover:hover::before {
-  opacity: 1;
+  .link { @apply underline decoration-2 underline-offset-4 hover:decoration-4; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }

@@ -1,10 +1,9 @@
 ---
 import '../styles/globals.css';
 
-// Fonts via @fontsource – lokal gehostet, DSGVO-konform (kein Google-CDN-Request zur Laufzeit)
-import '@fontsource-variable/plus-jakarta-sans';
-import '@fontsource/kalam/400.css';
-import '@fontsource/kalam/700.css';
+// Lokal gehostet über @fontsource, kein Request an Google (DSGVO)
+import '@fontsource-variable/gabarito';
+import data from '../data/content.json';
 
 export interface Props {
   title:       string;
@@ -13,7 +12,8 @@ export interface Props {
   ogImage?:    string;
 }
 
-const { title, description, canonical, ogImage = '/images/og-image.jpg' } = Astro.props;
+const { title, description, canonical, ogImage = data.meta.og_image } = Astro.props;
+const ogUrl = new URL(ogImage, Astro.site).href; // Social-Vorschauen brauchen eine absolute URL
 ---
 <!doctype html>
 <html lang="de">
@@ -21,12 +21,13 @@ const { title, description, canonical, ogImage = '/images/og-image.jpg' } = Astr
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content={description} />
+  <meta name="theme-color" content="#FF5B1F" />
   <link rel="canonical" href={canonical} />
 
   <!-- Open Graph -->
   <meta property="og:title"       content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:image"       content={ogImage} />
+  <meta property="og:image"       content={ogUrl} />
   <meta property="og:url"         content={canonical} />
   <meta property="og:type"        content="website" />
   <meta property="og:locale"      content="de_DE" />
@@ -35,7 +36,7 @@ const { title, description, canonical, ogImage = '/images/og-image.jpg' } = Astr
   <meta name="twitter:card"        content="summary_large_image" />
   <meta name="twitter:title"       content={title} />
   <meta name="twitter:description" content={description} />
-  <meta name="twitter:image"       content={ogImage} />
+  <meta name="twitter:image"       content={ogUrl} />
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -49,14 +50,15 @@ const { title, description, canonical, ogImage = '/images/og-image.jpg' } = Astr
       "url": "https://tygar-digital.de",
       "email": "tygar-digital@gmail.com",
       "areaServed": { "@type": "Place", "name": "Köln / Bonn" },
-      "description": "Webdesign & Digitalisierung für kleine Betriebe.",
+      "description": "Webdesign für lokale Betriebe.",
       "serviceType": ["Webdesign", "SEO", "Prozessautomatisierung"]
     }
   </script>
 
   <title>{title}</title>
 </head>
-<body class="bg-brand-bg text-brand-text font-sans overflow-x-hidden">
+<body>
+  <a href="#inhalt" class="sr-only z-[60] bg-brand-pine p-4 text-brand-rose focus:not-sr-only focus:fixed">Zum Inhalt springen</a>
   <slot />
 </body>
 </html>

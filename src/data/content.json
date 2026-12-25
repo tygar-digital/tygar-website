@@ -1,522 +1,111 @@
 {
-  "_comment": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
-  "_comment2": "  TYGAR WEBSITE – CONTENT FILE                                           ",
-  "_comment3": "  Ändere hier Text, Projekte, Leistungen usw.                              ",
-  "_comment4": "  Logo austauschen: public/logo.svg ersetzen (oder PNG → logo_svg ändern)  ",
-  "_comment5": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
+  "_hinweis": "Alle Texte, Preise und Links der Website. Logo austauschen: public/logo.svg ersetzen.",
   "meta": {
-    "title": "Tygar – Professionelle Websites für lokale Unternehmen",
-    "description": "Dein professioneller Online-Auftritt zum fairen Fixpreis. Webdesign, Terminbuchung und laufende Betreuung für Cafés, Friseure, Handwerker und Dienstleister im Raum Köln/Bonn.",
-    "og_image": "/images/og-image.jpg",
+    "title": "Tygar – Websites für lokale Betriebe in Köln und Bonn",
+    "description": "Webdesign für Cafés, Friseure, Handwerker und Dienstleister im Raum Köln/Bonn. Erst der kostenlose Entwurf, dann deine Website zum Festpreis von 490 €.",
+    "og_image": "/images/og-image.png",
     "canonical": "https://tygar-digital.de"
   },
   "brand": {
     "name": "Tygar",
     "logo_svg": "/logo.svg",
-    "tagline": "Websites für lokale Unternehmen",
     "email": "tygar-digital@gmail.com",
-    "phone": "",
     "location": "Köln / Bonn",
-    "social": {
-      "linkedin": "#",
-      "instagram": "#"
-    }
+    "social": { "linkedin": "", "instagram": "" }
+  },
+  "mail": {
+    "subject": "Kostenloser Entwurf",
+    "body": "Hallo Jan,\n\nich hätte gern einen kostenlosen Entwurf.\n\nMein Betrieb:\nOrt:\nBisherige Website (falls vorhanden):\nTelefon für Rückfragen:\n"
   },
   "nav": {
     "links": [
-      {
-        "label": "Leistungen",
-        "href": "#leistungen"
-      },
-      {
-        "label": "Beispiele",
-        "href": "#beispiele"
-      },
-      {
-        "label": "Preise",
-        "href": "#preise"
-      },
-      {
-        "label": "FAQ",
-        "href": "#faq"
-      }
+      { "label": "Beispiele", "href": "/#beispiele" },
+      { "label": "Leistungen", "href": "/#leistungen" },
+      { "label": "Preise", "href": "/#preise" },
+      { "label": "Über Jan", "href": "/#jan" },
+      { "label": "Fragen", "href": "/#fragen" }
     ],
-    "cta": {
-      "label": "Kostenloser Entwurf →",
-      "href": "mailto:tygar-digital@gmail.com"
-    }
+    "cta": "Entwurf anfragen"
   },
   "hero": {
-    "badge": "Deutschland wird digital",
-    "headline": [
-      "Du kümmerst dich",
-      "um deine Kunden.",
-      "*Wir uns um deine Website.*"
-    ],
-    "subtext": "",
-    "highlight": "Denn deine Kunden suchen online nach dir.",
-    "cta_primary": {
-      "label": "Kostenlosen Entwurf anfordern →",
-      "href": "mailto:tygar-digital@gmail.com"
-    },
-    "cta_secondary": {
-      "label": "Preise ansehen",
-      "href": "#preise"
-    },
-    "kpis": [
-      {
-        "value": "Gratis",
-        "label": "Entwurf vorab",
-        "color": "emerald"
-      },
-      {
-        "value": "3",
-        "label": "Wochen bis online",
-        "color": "cyan"
-      },
-      {
-        "value": "Null",
-        "label": "Technik-Stress",
-        "color": "violet"
-      }
-    ],
-    "trust_items": [
-      "Erst sehen, dann entscheiden",
-      "In 2–3 Wochen umgesetzt",
-      "Minimaler Aufwand für dich",
-      "Langfristige Betreuung"
-    ],
-    "marquee_items": [
-      "Professionelle Website",
-      "Online gefunden werden",
-      "Mehr Anfragen",
-      "Terminbuchung",
-      "Google-Sichtbarkeit",
-      "Mobiloptimiert",
-      "Rundum-sorglos",
-      "Faire Preise",
-      "DSGVO-konform",
-      "Persönliche Betreuung",
-      "In 3 Wochen live",
-      "Lokale Unternehmen",
-      "Kostenloser Entwurf"
-    ],
-    "trust_badges": [
-      {
-        "icon_svg": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/></svg>",
-        "label": "DSGVO-konform"
-      },
-      {
-        "icon_svg": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/><polyline points='9 12 11 14 15 10'/></svg>",
-        "label": "Kein Risiko"
-      },
-      {
-        "icon_svg": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z'/><circle cx='12' cy='10' r='3'/></svg>",
-        "label": "Made in Köln"
-      },
-      {
-        "icon_svg": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z'/></svg>",
-        "label": "Persönlicher Support"
-      },
-      {
-        "icon_svg": "<svg width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'/></svg>",
-        "label": "In 3 Wochen live"
-      }
-    ],
-    "collage": {
-      "review": {
-        "text": "Super professionell und schnell. Endlich eine Website, die zu meinem Laden passt!",
-        "author": "Lisa M., Friseursalon"
-      },
-      "stats": {
-        "value": "+180%",
-        "label": "mehr Anfragen nach Launch"
-      },
-      "customer": {
-        "alt": "Zufriedener Cafébesitzer"
-      },
-      "mockup": {
-        "domain": "hairlounge-koeln.de",
-        "brand_name": "Hairlounge",
-        "tagline_label": "Friseursalon Köln",
-        "tagline_line1": "Dein Style.",
-        "tagline_line2": "Unsere Leidenschaft.",
-        "subtitle": "Modernes Haarstyling im Herzen von Köln — professionell, entspannt & immer auf Augenhöhe.",
-        "cta_primary": "Termin vereinbaren →",
-        "cta_secondary": "Preise ansehen",
-        "nav_cta": "Termin buchen",
-        "nav_links": ["Leistungen", "Team", "Preise", "Kontakt"],
-        "services": [
-          { "name": "Schnitt & Styling", "price": "ab 35 €" },
-          { "name": "Färben & Strähnen", "price": "ab 65 €" },
-          { "name": "Bartpflege", "price": "ab 20 €" },
-          { "name": "Brautstyling", "price": "auf Anfrage" }
-        ],
-        "phone_heading": "Termin buchen",
-        "phone_services": [
-          { "name": "Schnitt & Styling", "detail": "45 Min · 42 €", "selected": true },
-          { "name": "Färben & Strähnen", "detail": "90 Min · 85 €", "selected": false }
-        ],
-        "phone_month": "März 2026",
-        "phone_cta": "Termin bestätigen"
-      },
-      "notification": {
-        "title": "Neue Anfrage",
-        "text": "über deine Website eingegangen!",
-        "time": "Gerade eben"
-      }
-    }
+    "headline": ["Du kümmerst dich um deine Kunden.", "Wir uns um deine Website."],
+    "text": "Für Cafés, Salons und Handwerksbetriebe rund um Köln und Bonn. Du siehst zuerst einen kostenlosen Entwurf und entscheidest dann.",
+    "cta": "Kostenlosen Entwurf anfragen",
+    "secondary": { "label": "490 € Festpreis", "href": "#preise" }
+  },
+  "demos": {
+    "heading": "Drei Betriebe, drei eigene Gesichter.",
+    "text": "Die Betriebe sind ausgedacht, die Websites echt. Klick dich durch, auch am Handy.",
+    "cta": "Website öffnen",
+    "items": [
+      { "id": "cafe", "title": "Café Sosta", "text": "Dunkel und ruhig, mit Speisekarte und Galerie.", "url": "/showcase/cafe/index.html", "alt": "Startseite der Demo-Website für das Café Sosta: cremefarbener Schriftzug auf dunkelbraunem Grund" },
+      { "id": "elektriker", "title": "Elektro Schuster", "text": "Leistungen, Referenzen und Kontakt für den Notfall.", "url": "/showcase/elektriker/index.html", "alt": "Startseite der Demo-Website für Elektro Schuster: gelbe und weiße Schrift auf Schwarz mit einem Blitz" },
+      { "id": "friseur", "title": "Salon Bella", "text": "Preisliste, Team und Terminbuchung.", "url": "/showcase/friseur/index.html", "alt": "Startseite der Demo-Website für den Salon Bella: warme Rosatöne mit Serifenschrift" }
+    ]
   },
   "services": {
-    "label": "Leistungen",
-    "heading": ["Das *bekommst*", "du von uns"],
-    "subtext": "",
+    "heading": "Eine Website, die dir Arbeit abnimmt.",
     "items": [
-      {
-        "number": "01",
-        "accent": "emerald",
-        "icon": "monitor",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='2' y='3' width='20' height='14' rx='2'/><line x1='8' y1='21' x2='16' y2='21'/><line x1='12' y1='17' x2='12' y2='21'/></svg>",
-        "title": "Professionelle Website",
-        "text": "Deine digitale Visitenkarte — ein moderner Online-Auftritt, der Vertrauen schafft und neue Kunden bringt. Rund um die Uhr, auf jedem Gerät.",
-        "features": [
-          "Präsentiert dein Geschäft rund um die Uhr",
-          "Stärkt die Glaubwürdigkeit deiner Marke",
-          "Wird bei Google gefunden"
-        ]
-      },
-      {
-        "number": "02",
-        "accent": "cyan",
-        "icon": "zap",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'/></svg>",
-        "title": "Tools für deine Kunden",
-        "text": "Weniger Telefon, mehr Kunden. Mit einem Buchungssystem können deine Kunden selbstständig Termine buchen — du sparst Zeit für das, was zählt.",
-        "features": [
-          "Kunden buchen selbstständig Termine",
-          "Weniger Telefonklingeln & Rückrufe",
-          "Automatische Terminerinnerungen"
-        ]
-      },
-      {
-        "number": "03",
-        "accent": "violet",
-        "icon": "brain",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 2a5 5 0 0 1 4.5 7.2A5 5 0 0 1 19 14a5 5 0 0 1-3 4.6V22h-2v-3.4A5 5 0 0 1 8 14a5 5 0 0 1 2.5-4.3A5 5 0 0 1 12 2Z'/></svg>",
-        "title": "Digitale Assistenz",
-        "text": "Dein smarter Helfer im Hintergrund — beantwortet häufige Kundenfragen automatisch und hilft bei Texten & Inhalten.",
-        "coming_soon": true,
-        "features": [
-          "Beantwortet häufige Kundenfragen automatisch",
-          "Hilft bei Texten & Inhalten",
-          "Entlastet dich im Tagesgeschäft"
-        ]
-      }
+      { "title": "Kunden finden dich", "text": "Wer im Ort nach deinem Angebot sucht, landet auf einer Seite, die am Handy genauso gut funktioniert wie am Rechner." },
+      { "title": "Termine buchen sich selbst", "text": "Mit dem Buchungssystem wählen Kunden ihren Termin online und werden automatisch erinnert. Das Telefon klingelt seltener." },
+      { "title": "Die Technik bleibt bei uns", "text": "Hosting, Domain, Updates und kleine Änderungen laufen über uns. Neue Öffnungszeiten? Eine Nachricht reicht." }
     ],
-    "process_label": "Prozess",
-    "process_heading": ["So *läuft's*", "ab"],
-    "process_subtext": "Vier einfache Schritte — von der ersten Idee bis zu deiner fertigen Website.",
+    "process_heading": "In drei Wochen online",
     "steps": [
-      {
-        "number": "01",
-        "phase": "KENNENLERNEN",
-        "title": "Erstgespräch",
-        "text": "Wir lernen dein Business kennen, verstehen deine Ziele und besprechen, was du dir vorstellst. Kostenlos und unverbindlich.",
-        "duration": "30 Min"
-      },
-      {
-        "number": "02",
-        "phase": "PLANEN",
-        "title": "Kostenloser Entwurf",
-        "text": "Du bekommst einen kostenlosen Live-Entwurf deiner Website — zum Anschauen und Feedback geben. Gefällt's dir? Dann geht's weiter. Wenn nicht — keine Kosten.",
-        "duration": "Woche 1"
-      },
-      {
-        "number": "03",
-        "phase": "BAUEN",
-        "title": "Umsetzung",
-        "text": "Wir setzen deine Website um — schnell, professionell und mit regelmäßigen Updates an dich.",
-        "duration": "Woche 2–3"
-      },
-      {
-        "number": "04",
-        "phase": "STARTEN",
-        "title": "Launch & Betreuung",
-        "text": "Deine Website geht live. Und wir bleiben dran — mit Hosting, Updates und persönlichem Support.",
-        "duration": "Woche 3+"
-      }
-    ]
-  },
-  "portfolio": {
-    "label": "Portfolio",
-    "heading": ["Ausgewählte", "Projekte"],
-    "cta": {
-      "label": "Alle Projekte →",
-      "href": "mailto:tygar-digital@gmail.com"
-    },
-    "items": [
-      {
-        "accent": "emerald",
-        "icon": "monitor",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><rect x='2' y='3' width='20' height='14' rx='2'/><line x1='8' y1='21' x2='16' y2='21'/><line x1='12' y1='17' x2='12' y2='21'/></svg>",
-        "bg_label": "WEB",
-        "tags": [
-          "Webdesign",
-          "Astro"
-        ],
-        "tag_color": "emerald",
-        "title": "Corporate Website Redesign",
-        "text": "Kompletter Relaunch einer B2B-Website mit fokussiertem Messaging und optimiertem Conversion-Funnel.",
-        "result": "↑ +180% mehr Anfragen nach Launch",
-        "result_color": "emerald"
-      },
-      {
-        "accent": "cyan",
-        "icon": "zap",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'/></svg>",
-        "bg_label": "AUTO",
-        "tags": [
-          "Buchungssystem",
-          "n8n"
-        ],
-        "tag_color": "cyan",
-        "title": "Automatisiertes Buchungssystem",
-        "text": "Vollautomatische Terminverwaltung inklusive Reminder, CRM-Sync und Rechnungsstellung.",
-        "result": "⚡ 0 manuelle Schritte im gesamten Prozess",
-        "result_color": "cyan"
-      },
-      {
-        "accent": "violet",
-        "icon": "brain",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M12 2a5 5 0 0 1 4.5 7.2A5 5 0 0 1 19 14a5 5 0 0 1-3 4.6V22h-2v-3.4A5 5 0 0 1 8 14a5 5 0 0 1 2.5-4.3A5 5 0 0 1 12 2Z'/></svg>",
-        "bg_label": "KI",
-        "tags": [
-          "KI",
-          "Claude API"
-        ],
-        "tag_color": "violet",
-        "title": "KI-Kundenservice Bot",
-        "text": "Intelligenter 24/7-Support-Chatbot mit Wissensbasis, Eskalationslogik und CRM-Anbindung.",
-        "result": "◈ –60% Support-Anfragen ans Team",
-        "result_color": "violet"
-      }
-    ]
-  },
-  "about": {
-    "label": "Über Tygar",
-    "headline": [
-      "Der *Mensch* hinter Tygar."
-    ],
-    "mission_label": "Warum Tygar",
-    "mission_headline": [
-      "*Professionell* online —",
-      "ohne den ganzen Stress."
-    ],
-    "mission_statement": "Wir glauben, dass jedes lokale Business einen professionellen Online-Auftritt verdient — ohne dafür wochenlang mit Agenturen zu diskutieren oder ein Vermögen auszugeben. Du kümmerst dich um deine Kunden, wir kümmern uns um den Rest.",
-    "mission_image": {
-      "alt": "Handwerker in seiner Werkstatt schaut auf sein Smartphone bei einer Tasse Kaffee"
-    },
-    "values": [
-      {
-        "accent": "emerald",
-        "icon": "zap",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'/></svg>",
-        "title": "Schnell startklar",
-        "text": "In 3 Wochen ist deine neue Website live. Kein endloses Hin und Her — wir starten direkt nach dem Erstgespräch."
-      },
-      {
-        "accent": "cyan",
-        "icon": "check",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><polyline points='20 6 9 17 4 12'/></svg>",
-        "title": "Du machst dein Ding",
-        "text": "Null Technik-Stress. Wir kümmern uns um Design, Hosting, Updates und alles Technische. Du konzentrierst dich auf das, was du am besten kannst."
-      },
-      {
-        "accent": "violet",
-        "icon": "heart",
-        "icon_svg": "<svg width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' aria-hidden='true'><path d='M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z'/></svg>",
-        "title": "Faire Preise",
-        "text": "Kein Kleingedrucktes. Ein Preis, alles drin. Keine 5-stelligen Agenturprojekte — sondern eine professionelle Lösung, die sich rechnet."
-      }
-    ],
-    "audience_label": "",
-    "audience": [],
-    "bio": "Ich weiß, wie stressig der Alltag als lokaler Unternehmer ist — da bleibt die eigene Website oft auf der Strecke. Genau deshalb habe ich Tygar gegründet: um Cafés, Friseuren, Handwerkern und Dienstleistern den Online-Auftritt zu geben, den sie verdienen. Ohne Technik-Stress, ohne Agentur-Bürokratie.",
-    "bio2": "Mit Hintergrund in Wirtschaftsinformatik und Digital Consulting bringe ich das technische Know-how mit — aber mein Fokus liegt immer auf dem, was für dich als Unternehmer zählt: mehr Sichtbarkeit, mehr Anfragen, weniger Aufwand. Persönlich, direkt und fair. Aus Köln/Bonn für die ganze Region.",
-    "image": {
-      "alt": "Jan de Martin, Gründer von Tygar"
-    },
-    "photo_placeholder": false,
-    "tags": [
-      "Webdesign",
-      "Lokale Unternehmen",
-      "Köln / Bonn",
-      "Persönliche Betreuung",
-      "Fairer Partner"
-    ],
-    "stats": []
-  },
-  "showcase": {
-    "label": "Live-Beispiele",
-    "heading": [
-      "Schau selbst —",
-      "so könnte das *Ergebnis* aussehen."
-    ],
-    "subtext": "Keine Mockups, keine Screenshots. Echte Websites, die du direkt ausprobieren kannst.",
-    "items": [
-      {
-        "accent": "emerald",
-        "type": "website",
-        "tag": "Café",
-        "title": "Café Beispiel",
-        "text": "Eleganter Auftritt für ein Café — mit animierter Speisekarte, Bildergalerie und stilvollem Design.",
-        "preview_url": "https://tygar.de/showcase/cafe",
-        "cta": "Live ansehen →"
-      },
-      {
-        "accent": "cyan",
-        "type": "website",
-        "tag": "Elektriker",
-        "title": "Elektro-Fachbetrieb Beispiel",
-        "text": "Professioneller Auftritt für einen Handwerksbetrieb — mit Leistungsübersicht, Referenzen und Notdienst-Kontakt.",
-        "preview_url": "https://tygar.de/showcase/elektriker",
-        "cta": "Live ansehen →"
-      },
-      {
-        "accent": "violet",
-        "type": "website",
-        "tag": "Friseursalon",
-        "title": "Friseursalon Beispiel",
-        "text": "Moderner Auftritt für einen Salon — mit Preisliste, Team-Vorstellung, Galerie und Online-Terminbuchung.",
-        "preview_url": "https://tygar.de/showcase/friseur",
-        "cta": "Live ansehen →"
-      }
+      { "when": "30 Minuten", "title": "Wir reden", "text": "Du erzählst von deinem Betrieb und davon, was die Website können soll." },
+      { "when": "Woche 1", "title": "Du siehst den Entwurf", "text": "Live im Browser und kostenlos. Gefällt er dir nicht, zahlst du nichts." },
+      { "when": "Woche 2 bis 3", "title": "Wir bauen", "text": "Du bekommst Zwischenstände und sagst, was anders werden soll." },
+      { "when": "Danach", "title": "Wir bleiben dran", "text": "Deine Website ist online und wir halten sie aktuell." }
     ]
   },
   "pricing": {
-    "label": "Preise",
-    "heading": [
-      "*Klare* Preise.",
-      "Keine \u00dcberraschungen."
+    "heading": "Rechne es dir selbst aus.",
+    "text": "Der Entwurf vorab ist immer kostenlos.",
+    "base": {
+      "label": "Deine Website",
+      "onetime": 490,
+      "monthly": 29,
+      "onetime_label": "einmalig",
+      "monthly_label": "im Monat",
+      "onetime_heading": "Einmalig",
+      "monthly_heading": "Monatlich",
+      "onetime_includes": ["Individuelles Design", "Für Handy und Rechner", "Grundlagen für Google", "Impressum und Datenschutz"],
+      "monthly_includes": ["Hosting und Domain", "Sicherheit und Updates", "Kleine Änderungen, etwa Öffnungszeiten", "Hilfe per Mail oder WhatsApp"]
+    },
+    "addons_heading": "Dazu, wenn du es brauchst",
+    "addons": [
+      { "label": "Kontaktformular", "onetime": 90, "monthly": 10 },
+      { "label": "Terminbuchung", "onetime": 190, "monthly": 20 },
+      { "label": "Blog oder News", "onetime": 290, "monthly": 20 }
     ],
-    "subtext": "Keine 5-stelligen Agenturprojekte. Sondern eine professionelle L\u00f6sung zum fairen Fixpreis. Alles aus einer Hand.",
-    "sections": [
-      {
-        "name": "Online Auftritt",
-        "description": "Deine professionelle Website. Fertig in 3 Wochen. Du bekommst vorab einen kostenlosen Entwurf — erst wenn du zufrieden bist, geht's los.",
-        "onetime": {
-          "heading": "Einmalig",
-          "base": {
-            "label": "Deine Website",
-            "original_price": "990 €",
-            "price": "490 €"
-          },
-          "includes": [
-            "Individuelles Design",
-            "Responsive (Mobile + Desktop)",
-            "SEO-Grundoptimierung",
-            "Impressum & Datenschutz"
-          ]
-        },
-        "monthly": {
-          "heading": "Monatlich",
-          "original_price": "49 €",
-          "price": "29 €",
-          "note": "Service-Paket",
-          "features": [
-            "Hosting & Domain",
-            "Sicherheit & Updates",
-            "Änderungen inklusive (Öffnungszeiten etc.)",
-            "Support per Mail oder WhatsApp"
-          ]
-        }
-      },
-      {
-        "name": "Add-ons",
-        "description": "Optionale Erweiterungen — buchbar bei Auftragsstellung.",
-        "onetime": {
-          "heading": "Einmalig",
-          "items": [
-            {
-              "label": "Kontaktformular",
-              "amount": "+90 €"
-            },
-            {
-              "label": "Buchungssystem / Terminkalender",
-              "amount": "+190 €"
-            },
-            {
-              "label": "Blog / News-Bereich",
-              "amount": "+290 €"
-            }
-          ]
-        },
-        "monthly": {
-          "heading": "Monatlich",
-          "items": [
-            {
-              "label": "Kontaktformular",
-              "amount": "+10 €/Monat"
-            },
-            {
-              "label": "Buchungssystem",
-              "amount": "+20 €/Monat"
-            },
-            {
-              "label": "Blog / CMS",
-              "amount": "+20 €/Monat"
-            }
-          ]
-        }
-      }
-    ],
+    "total_heading": "Dein Preis",
     "note": "Alle Preise zzgl. MwSt.",
-    "cta": {
-      "label": "Jetzt kostenlos starten →",
-      "href": "mailto:tygar-digital@gmail.com"
-    }
+    "cta": "Mit dieser Auswahl anfragen"
+  },
+  "about": {
+    "heading": "Hallo, ich bin Jan.",
+    "paragraphs": [
+      "Im Alltag eines kleinen Betriebs bleibt die eigene Website oft liegen. Deshalb habe ich Tygar gegründet: für Cafés, Friseure, Handwerker und Dienstleister, die gut aussehen wollen, ohne sich mit Technik oder Agenturen herumzuschlagen.",
+      "Ich komme aus der Wirtschaftsinformatik und der Digitalberatung. Du sprichst direkt mit mir, vom ersten Gespräch bis zur Änderung deiner Öffnungszeiten."
+    ],
+    "image_alt": "Jan de Martin, Gründer von Tygar"
   },
   "faq": {
-    "label": "FAQ",
-    "heading": ["Häufige", "*Fragen*"],
+    "heading": "Was du noch wissen willst",
     "items": [
-      {
-        "q": "Wie lange dauert es, bis meine Website online ist?",
-        "a": "In der Regel 3 Wochen. Nach dem Erstgespräch legen wir direkt los — du bekommst regelmäßig Zwischenstände und kannst jederzeit Feedback geben. Kein endloses Hin und Her."
-      },
-      {
-        "q": "Was, wenn mir der Entwurf nicht gefällt?",
-        "a": "Dann zahlst du nichts. Du bekommst vorab einen kostenlosen Live-Entwurf deiner Website. Erst wenn du zufrieden bist, starten wir mit der Umsetzung. Kein Risiko, kein Kleingedrucktes."
-      },
-      {
-        "q": "Brauche ich technisches Know-how?",
-        "a": "Überhaupt nicht. Du erzählst uns von deinem Business, wir kümmern uns um den Rest. Technik, Hosting, Updates — alles läuft über uns. Du musst dich um nichts kümmern."
-      },
-      {
-        "q": "Kann ich Inhalte selbst ändern?",
-        "a": "Kleine Änderungen wie Öffnungszeiten oder Kontaktdaten laufen über uns — so bleibt dein Design immer professionell. Schreib uns einfach, wir setzen das zeitnah um. Im Service-Paket inklusive."
-      },
-      {
-        "q": "Für wen ist Tygar das Richtige?",
-        "a": "Für lokale Unternehmen, die professionell online auftreten wollen, ohne sich mit Technik herumzuschlagen. Cafés, Friseure, Handwerker, Praxen, Dienstleister — alle, die im Alltag keine Zeit für Webdesign haben."
-      }
+      { "q": "Was, wenn mir der Entwurf nicht gefällt?", "a": "Dann zahlst du nichts. Erst wenn du mit dem Entwurf zufrieden bist, starten wir mit der Umsetzung." },
+      { "q": "Wie lange dauert es, bis meine Website online ist?", "a": "In der Regel drei Wochen. Nach dem Erstgespräch legen wir los, du bekommst Zwischenstände und kannst jederzeit Feedback geben." },
+      { "q": "Muss ich mich mit Technik auskennen?", "a": "Nein. Du erzählst uns von deinem Betrieb, den Rest übernehmen wir." },
+      { "q": "Kann ich Inhalte selbst ändern?", "a": "Kleine Änderungen wie Öffnungszeiten oder Kontaktdaten übernehmen wir für dich, das ist im monatlichen Preis enthalten. Wenn du regelmäßig selbst schreiben willst, passt der Blog dazu." },
+      { "q": "Für wen ist Tygar gedacht?", "a": "Für lokale Betriebe, die im Alltag keine Zeit für ihre Website haben: Cafés, Friseure, Handwerker, Praxen und Dienstleister." }
     ]
   },
   "footer": {
-    "cta": {
-      "heading": "Bereit für deinen neuen Online-Auftritt?",
-      "label": "Kostenlosen Entwurf anfordern →",
-      "href": "mailto:tygar-digital@gmail.com"
-    },
+    "heading": "Zeig uns deinen Betrieb. Wir zeigen dir deine Website.",
+    "cta": "Kostenlosen Entwurf anfragen",
     "legal_links": [
-      {
-        "label": "Impressum",
-        "href": "/impressum"
-      },
-      {
-        "label": "Datenschutz",
-        "href": "/datenschutz"
-      }
+      { "label": "Impressum", "href": "/impressum" },
+      { "label": "Datenschutz", "href": "/datenschutz" }
     ],
     "copyright": "© 2026 Tygar"
   }
