@@ -1,12 +1,10 @@
-/* Aus dem Prototyp übernommen (docs/umbau/referenz/prototyp.html). Schriften lokal in /public/fonts (DSGVO). */
+/* Aus dem Prototyp übernommen (docs/umbau/referenz/prototyp.html). Schriften lokal in /public/fonts (DSGVO).
+   Die Zusatzschriften G, F, X stehen in /public/fonts/zusatz.css und laden erst kurz vor der Vorschau (Base.astro). */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @font-face{font-family:H;src:url(/fonts/host-grotesk.woff2) format('woff2');font-weight:100 1000;font-display:swap}
-@font-face{font-family:G;src:url(/fonts/gloock.woff2) format('woff2');font-weight:100 1000;font-display:swap}
-@font-face{font-family:F;src:url(/fonts/familjen-grotesk.woff2) format('woff2');font-weight:100 1000;font-display:swap}
-@font-face{font-family:X;src:url(/fonts/sofia-sans-extra-condensed.woff2) format('woff2');font-weight:100 1000;font-display:swap}
 *{box-sizing:border-box;margin:0}
 :root{--b:#7A0F45;--l:#F1F53F;--p:clamp(20px,4.45vw,72px)}
 body{background:#fff;color:var(--b);font:400 19px/1.5 H,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}

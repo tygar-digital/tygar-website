@@ -1,7 +1,7 @@
 # Plan: Restpunkte nach dem Umbau
 
 **Ziel:** Handy-Ladezeit und Ladegewicht unter die Grenzen aus `docs/umbau/UMBAUPLAN.md` bringen, das Foto wie im Prototyp zuschneiden und den Rückweg dokumentieren.
-**Status:** freigegeben von Jan.
+**Status:** abgenommen am 25.12.2026 nach zwei Prüfrunden. Bekannt und akzeptiert: Ohne JavaScript zeigt der Rechner nur das erste Beispielbild.
 **Nicht Teil davon:** Formulardienst, Friseur-Demo (Bilder liegen auf einem hier gesperrten Server), Löschliste, Aussehen der Seite.
 
 ## Schritte
@@ -24,12 +24,12 @@ Der lokale Server muss gzip oder brotli liefern, sonst sind die Werte nicht verg
 
 ## Erfolgskriterien
 
-- [ ] Lighthouse mobil, Median: Tempo ab 90, LCP unter 2,5 s, CLS unter 0,1, übertragene Daten unter 600 KB
-- [ ] Barrierefreiheit, Best Practices und SEO ab 95
-- [ ] Zeichen unten rechts im Foto ist bei 390 und 1440 px nicht sichtbar, Kopf nicht angeschnitten
-- [ ] `node docs/umbau/quellen/pruefen.cjs <URL>` ohne Fehler, Skript unverändert
-- [ ] Alle vier Vorschau-Designs und alle vier Beispiele zeigen nach dem Scrollen ihre Bilder und Schriften, bei 390 und 1440 px
-- [ ] Startbild am Handy (390 px, dreifache Pixeldichte) sichtbar scharf
-- [ ] `grep tailwindcss-animate package.json package-lock.json` findet nichts, Build läuft
-- [ ] `docs/umbau/messwerte.md` enthält Vorher- und Nachher-Werte
-- [ ] Keine anderen sichtbaren Änderungen gegenüber `docs/umbau/referenz/`
+- [x] Lighthouse mobil, Median: Tempo ab 90, LCP unter 2,5 s, CLS unter 0,1, übertragene Daten unter 600 KB
+- [x] Barrierefreiheit, Best Practices und SEO ab 95
+- [x] Zeichen unten rechts im Foto ist bei 390 und 1440 px nicht sichtbar, Kopf nicht angeschnitten
+- [x] `node docs/umbau/quellen/pruefen.cjs <URL>` ohne Fehler, Skript unverändert
+- [x] Alle vier Vorschau-Designs und alle vier Beispiele zeigen nach dem Scrollen ihre Bilder und Schriften, bei 390 und 1440 px
+- [x] Startbild am Handy (390 px, dreifache Pixeldichte) sichtbar scharf
+- [x] `grep tailwindcss-animate package.json package-lock.json` findet nichts, Build läuft
+- [x] `docs/umbau/messwerte.md` enthält Vorher- und Nachher-Werte
+- [x] Keine anderen sichtbaren Änderungen gegenüber `docs/umbau/referenz/`

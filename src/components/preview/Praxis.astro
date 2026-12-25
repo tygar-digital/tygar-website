@@ -1,7 +1,9 @@
 ---
 // Bild für „Praxis“ fehlt noch (Schritt 5). Übergangsweise der Raum aus der Café-Demo.
 import praxis from '../../assets/vorschau/praxis.webp';
+import { srcset } from '../../lib/bilder';
 const { item } = Astro.props;
+const praxisSs = await srcset(praxis, [480, 620]);
 ---
 <div class="m praxis" data-branche="praxis">
   <div class="l">
@@ -10,5 +12,5 @@ const { item } = Astro.props;
     <p>{item.text}</p>
     <u>{item.button}</u>
   </div>
-  <img src={praxis.src} width={praxis.width} height={praxis.height} alt="" loading="lazy" decoding="async" />
+  <img data-nah data-src={praxis.src} data-srcset={praxisSs} sizes="(max-width: 900px) 50vw, 30vw" width={praxis.width} height={praxis.height} alt="" decoding="async" />
 </div>
