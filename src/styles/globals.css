@@ -90,8 +90,6 @@ html{scroll-behavior:smooth}
 h1{text-align:center;font-size:clamp(2.6rem,5.1vw,6rem);padding:0 var(--p)}
 h1 br{display:block}
 
-.stage{width:max(1000px,min(100vw,calc((100svh - 190px)*2.05),1900px));margin:-1vw 0 0 50%;transform:translateX(-50%)}
-.stage img{width:100%;-webkit-mask:linear-gradient(#000 91%,transparent),linear-gradient(90deg,transparent,#000 3.5%,#000 96.5%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
 
 .hl,.hr{position:absolute;z-index:3;top:clamp(190px,20vw,390px)}
 .hl{left:var(--p);width:clamp(220px,20vw,330px)}
@@ -111,7 +109,7 @@ h1{text-align:left}
 h1 br{display:none}
 .hl,.hr{position:static;width:auto;padding:0 var(--p)}
 .hl{margin:18px 0 22px}
-.stage{order:3;width:190vw;margin-top:-6vw}
+
 .try{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:64px}
 .try>div:first-child{display:contents}
 .v{order:1;margin:26px 0 4px}
@@ -231,3 +229,20 @@ footer .lg{width:100%}
 .legal a{text-decoration:underline;text-underline-offset:3px}
 .legal strong{font-weight:600}
 .zurueck{display:inline-block;margin-bottom:36px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* Hero-Szene: drei scharfe Bildschirme + laufender Vektor-Tiger */
+.scene{position:relative;width:min(1400px,calc((100svh - 250px) * 1.9),calc(100vw - 2 * var(--p)));aspect-ratio:1.9;margin:2.5vh auto 0}
+.frame{position:absolute;overflow:hidden;border-radius:1vw;background:#1B1719;aspect-ratio:1.12;box-shadow:0 0 0 .3vw #1B1719,0 3.4vw 5vw -1.6vw rgba(50,10,30,.4)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.f-links{left:0;top:45%;width:30%}
+.f-mitte{left:32%;top:30%;width:36%;z-index:2}
+.f-rechts{right:0;top:45%;width:30%}
+.tiger-wrap{position:absolute;left:33%;width:34%;top:-1%;z-index:3;pointer-events:none}
+@media(max-width:900px){
+  .scene{width:calc(100vw - 2 * var(--p));aspect-ratio:1.2;margin-top:0}
+  .f-links{left:-4%;top:52%;width:36%}
+  .f-rechts{right:-4%;top:52%;width:36%}
+  .f-mitte{left:26%;top:34%;width:48%}
+  .tiger-wrap{left:24%;width:52%;top:4%}
+}
+@media(prefers-reduced-motion:reduce){.tiger *{animation:none}}

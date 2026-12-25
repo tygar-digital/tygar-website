@@ -1,6 +1,9 @@
 ---
 import { Picture } from 'astro:assets';
-import tigerStage from '../assets/hero/tiger-stage.webp';
+import Tiger from './Tiger.astro';
+import screenCafe from '../assets/hero/screens/cafe.webp';
+import screenElektriker from '../assets/hero/screens/elektriker.webp';
+import screenFriseur from '../assets/hero/screens/friseur.webp';
 
 const { data } = Astro.props;
 ---
@@ -8,8 +11,18 @@ const { data } = Astro.props;
   <h1 id="titel">{data.headline[0]} <br>{data.headline[1]}</h1>
   <p class="hl">{data.text}</p>
   <div class="hr"><a class="btn" href={data.cta.href}>{data.cta.label}</a></div>
-  <div class="stage">
-    <Picture src={tigerStage} widths={[800, 1200, 1800]} quality={72} sizes="(max-width: 900px) 190vw, 100vw"
-      formats={['webp']} alt={data.image_alt} loading="eager" fetchpriority="high" />
+
+  <!-- Drei Bildschirme als scharfe Bilder, der Tiger läuft über den mittleren -->
+  <div class="scene" role="img" aria-label={data.image_alt}>
+    <div class="frame f-links"><Picture src={screenCafe} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={80} alt="" loading="eager" /></div>
+    <div class="frame f-mitte"><Picture src={screenElektriker} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={80} alt="" loading="eager" /></div>
+    <div class="frame f-rechts"><Picture src={screenFriseur} widths={[480, 800]} sizes="(max-width: 900px) 48vw, 36vw" formats={['webp']} quality={80} alt="" loading="eager" /></div>
+    <div class="tiger-wrap"><Tiger label={data.image_alt} /></div>
   </div>
 </section>
+
+<script>
+  // Reduzierte Bewegung: Gangzyklus anhalten
+  const svg = document.querySelector('.tiger') as SVGSVGElement | null;
+  if (svg && matchMedia('(prefers-reduced-motion: reduce)').matches) svg.pauseAnimations();
+</script>
