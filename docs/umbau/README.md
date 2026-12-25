@@ -1,6 +1,6 @@
 # Umbau der Tygar-Website: hier starten
 
-**Stand:** 25.12.2026. Geplant und als Prototyp entworfen, noch nicht umgesetzt.
+**Stand:** 25.12.2026. Im Code umgesetzt (Schritte 4 bis 9), noch nicht live. Offenes steht in `ENTSCHEIDUNGEN.md` und als offene Kriterien im Plan.
 
 | Datei | Wofür |
 |---|---|

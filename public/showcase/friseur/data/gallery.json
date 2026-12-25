@@ -7,7 +7,7 @@
   "bilder": [
     {
       "id": "gal-001",
-      "src": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/b4d1f1-600.webp",
       "alt": "Warmes Balayage mit natürlichem Farbverlauf",
       "kategorie": "Balayage",
       "stylist_id": "bella",
@@ -15,7 +15,7 @@
     },
     {
       "id": "gal-002",
-      "src": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/8b13de-600.webp",
       "alt": "Professionelle Haarcoloration im Salon",
       "kategorie": "Farbe",
       "stylist_id": "bella",
@@ -23,7 +23,7 @@
     },
     {
       "id": "gal-003",
-      "src": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/7bcbfa-600.webp",
       "alt": "Moderner Damenschnitt mit Volumen",
       "kategorie": "Schnitt",
       "stylist_id": "lena",
@@ -31,7 +31,7 @@
     },
     {
       "id": "gal-004",
-      "src": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/138dad-600.webp",
       "alt": "Hochzeit Brautfrisur Hochsteckfrisur elegant",
       "kategorie": "Braut",
       "stylist_id": "bella",
@@ -39,7 +39,7 @@
     },
     {
       "id": "gal-005",
-      "src": "https://images.unsplash.com/photo-1519735777090-ec97162dc266?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/ec9716-600.webp",
       "alt": "Herrenschnitt klassisch mit Fade",
       "kategorie": "Herren",
       "stylist_id": "marco",
@@ -47,7 +47,7 @@
     },
     {
       "id": "gal-006",
-      "src": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/dfd03e-600.webp",
       "alt": "Haarfarbe Behandlung kupferrot natürlich",
       "kategorie": "Farbe",
       "stylist_id": "bella",
@@ -55,7 +55,7 @@
     },
     {
       "id": "gal-007",
-      "src": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=600&fit=crop&crop=faces&q=80",
+      "src": "assets/images/8b13de-600-faces.webp",
       "alt": "Blondes Balayage mit Highlights sonnenverwöhnt",
       "kategorie": "Balayage",
       "stylist_id": "bella",
@@ -63,7 +63,7 @@
     },
     {
       "id": "gal-008",
-      "src": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/ed2fc6-600.webp",
       "alt": "Kurzer Bob Damenschnitt frisch und modern",
       "kategorie": "Schnitt",
       "stylist_id": "lena",
@@ -71,7 +71,7 @@
     },
     {
       "id": "gal-009",
-      "src": "https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&h=600&fit=crop&q=80",
+      "src": "assets/images/8baeec-600.webp",
       "alt": "Salonatmosphäre Innenraum Schwabing",
       "kategorie": "Salon",
       "stylist_id": null,

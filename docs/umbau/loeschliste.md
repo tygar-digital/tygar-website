@@ -1,6 +1,6 @@
 # Löschliste Demos (Schritt 10)
 
-**Status: vorgelegt, noch nicht gelöscht.** Erst nach Jans ausdrücklichem Ja löschen (Plan, Schritt 10).
+**Status: vorgelegt, noch nicht gelöscht, außer den unten als erledigt markierten Dateien.** Erst nach Jans ausdrücklichem Ja löschen (Plan, Schritt 10).
 
 ## Elektriker-Demo: nicht referenzierte PNG (rund 100 MB)
 
@@ -25,7 +25,7 @@ Für jede Datei existiert eine WebP-Fassung, die auf der Seite genutzt wird.
 
 ## Doppelte Dateien außerhalb der Demos
 
-- `public/impressum.html`, `public/datenschutz.html`: veraltete Doppel der Rechtsseiten `/impressum` und `/datenschutz`
+- **Erledigt am 25.12.2026 mit Jans Ja:** `public/impressum.html`, `public/datenschutz.html`: veraltete Doppel der Rechtsseiten `/impressum` und `/datenschutz`
 - Demo-Sitemaps (`sitemap*.xml` in `public/showcase/`): `noindex` ist gesetzt, Sitemaps passen nicht mehr zur Seite (Schritt 10)
 
 Die gelöschten Dateien bleiben in der Git-Historie. Das Repo wird dadurch nicht kleiner.
