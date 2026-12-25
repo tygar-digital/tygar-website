@@ -4,9 +4,15 @@ import demoElektriker from '../assets/demos/elektriker.webp';
 import demoFriseur from '../assets/demos/friseur.webp';
 import demoPhysio from '../assets/demos/physio.webp';
 
+import { srcset } from '../lib/bilder';
+
 const { data } = Astro.props;
 // Reihenfolge entspricht content.json → demos.items
 const bilder = [demoCafe, demoElektriker, demoFriseur, demoPhysio];
+
+// Passende Breiten: auf dem Handy reichen 480 bis 720 px, am Rechner bis 900 px
+const srcsets = await Promise.all(bilder.map((b) => srcset(b, [480, 720, 900])));
+const bildGroesse = '(max-width: 900px) 100vw, 46vw';
 ---
 <section class="ex" id="beispiele" aria-labelledby="beispiele-titel">
   <div>
@@ -19,7 +25,7 @@ const bilder = [demoCafe, demoElektriker, demoFriseur, demoPhysio];
             <span>{it.text}</span>
           </a>
           <div class="mw">
-            <img src={bilder[i].src} width={bilder[i].width} height={bilder[i].height} alt={`Website ${it.title}`} loading="lazy" decoding="async" />
+            <img src={bilder[i].src} srcset={srcsets[i]} sizes={bildGroesse} width={bilder[i].width} height={bilder[i].height} alt={`Website ${it.title}`} loading="lazy" decoding="async" />
           </div>
         </li>
       ))}
@@ -28,7 +34,7 @@ const bilder = [demoCafe, demoElektriker, demoFriseur, demoPhysio];
   </div>
   <div class="win" aria-hidden="true">
     {bilder.map((b, i) => (
-      <img class={i === 0 ? 'on' : ''} src={b.src} width={b.width} height={b.height} alt="" loading="lazy" decoding="async" />
+      <img class={i === 0 ? 'on' : ''} src={b.src} srcset={srcsets[i]} sizes={bildGroesse} width={b.width} height={b.height} alt="" loading="lazy" decoding="async" />
     ))}
   </div>
 </section>

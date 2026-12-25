@@ -745,3 +745,15 @@ kunde-name/               ← Dieser Ordner ist der Output
 11. **Checkliste (Abschnitt 12) vor jeder Übergabe vollständig prüfen.**
 12. **Lighthouse > 90.** Astro ist schnell – halte es schnell.
 13. **Immer einen vollständigen, deployablen Ordner liefern** (Abschnitt 14).
+
+---
+
+## 16. Standardablauf: Planen, Umsetzen, Prüfen
+
+Größere Aufgaben laufen über den Skill `umbau` (`.claude/skills/umbau/SKILL.md`), egal welches Modell im Chat gewählt ist. Groß heißt: neue Section oder Seite, Redesign, neue Funktion oder mehr als etwa drei Dateien.
+
+- **`planer`** (großes Modell) schreibt den Plan mit messbaren Erfolgskriterien
+- **`umsetzer`** (Haiku) setzt den freigegebenen Plan um
+- **`pruefer`** (großes Modell) baut, testet und misst, ändert aber nichts
+
+Kleine Änderungen (Texte, Preise, Öffnungszeiten, Tippfehler) gehen ohne Plan direkt an `umsetzer`. Fragen und Beratung beantwortet der Chat selbst.

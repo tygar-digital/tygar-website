@@ -1,13 +1,16 @@
 ---
 import cafeA from '../../assets/vorschau/cafe-a.webp';
 import cafeB from '../../assets/vorschau/cafe-b.webp';
+import { srcset } from '../../lib/bilder';
 const { item } = Astro.props;
+const cafeASs = await srcset(cafeA, [480, 620]);
+const cafeBSs = await srcset(cafeB, [480, 720]);
 ---
 <div class="m cafe" data-branche="cafe">
   <div class="mn"><b data-n></b><span>{item.links[0]}</span><span>{item.links[1]}</span><span>{item.links[2]}</span></div>
   <div class="big" data-n data-max="12.5" data-k="112"></div>
   <p>{item.text}</p>
   <u>{item.button}</u>
-  <img class="a" src={cafeA.src} width={cafeA.width} height={cafeA.height} alt="" loading="lazy" decoding="async" />
-  <img class="b" src={cafeB.src} width={cafeB.width} height={cafeB.height} alt="" loading="lazy" decoding="async" />
+  <img class="a" data-nah data-src={cafeA.src} data-srcset={cafeASs} sizes="(max-width: 900px) 40vw, 20vw" width={cafeA.width} height={cafeA.height} alt="" decoding="async" />
+  <img class="b" data-nah data-src={cafeB.src} data-srcset={cafeBSs} sizes="(max-width: 900px) 40vw, 20vw" width={cafeB.width} height={cafeB.height} alt="" decoding="async" />
 </div>

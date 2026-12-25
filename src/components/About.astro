@@ -9,3 +9,13 @@ const { data } = Astro.props;
     {data.paragraphs.map((p: string) => <p>{p}</p>)}
   </div>
 </section>
+
+<style>
+  /* Ausschnitt 2 % bis 92 % der Bildhöhe, volle Breite (wie im Prototyp). jan.webp bleibt unverändert. */
+  .ab img {
+    aspect-ratio: 800 / 1081;
+    height: auto;
+    object-fit: cover;
+    object-position: 50% 20%;
+  }
+</style>

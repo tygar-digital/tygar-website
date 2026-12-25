@@ -1,9 +1,11 @@
 ---
 import salon from '../../assets/vorschau/salon.webp';
+import { srcset } from '../../lib/bilder';
 const { item } = Astro.props;
+const salonSs = await srcset(salon, [480, 620]);
 ---
 <div class="m salon" data-branche="salon">
-  <img src={salon.src} width={salon.width} height={salon.height} alt="" loading="lazy" decoding="async" />
+  <img data-nah data-src={salon.src} data-srcset={salonSs} sizes="(max-width: 900px) 50vw, 30vw" width={salon.width} height={salon.height} alt="" decoding="async" />
   <div class="r">
     <div class="mn"><span>{item.links[0]}</span><span>{item.links[1]}</span><span>{item.links[2]}</span></div>
     <div class="big" data-n data-max="9.6" data-k="86"></div>

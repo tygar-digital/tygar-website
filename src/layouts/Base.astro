@@ -56,5 +56,46 @@ const ogUrl = new URL(ogImage, Astro.site).href; // Social-Vorschauen brauchen e
 <body>
   <a href="#inhalt" class="skip">Zum Inhalt springen</a>
   <slot />
+
+  <script>
+    // Bilder mit data-nah laden erst, wenn sie fast im Blickfeld sind (ohne Scrollen kein Download)
+    const bilder = Array.from(document.querySelectorAll<HTMLImageElement>('img[data-nah]'));
+    const laden = (img: HTMLImageElement) => {
+      if (img.dataset.srcset) img.srcset = img.dataset.srcset;
+      if (img.dataset.src) img.src = img.dataset.src;
+      img.removeAttribute('data-nah');
+    };
+    if ('IntersectionObserver' in window) {
+      // Vorschau-Bilder hängen in Designs, die per clip-path verborgen sind. Beobachtet wird deshalb der Rahmen (.scr),
+      // dann laden alle Designs darin zusammen.
+      const ziele = new Set<Element>(bilder.map((img) => img.closest('.scr') ?? img));
+      const bildBeobachter = new IntersectionObserver((eintraege) => {
+        eintraege.forEach((e) => {
+          if (!e.isIntersecting) return;
+          const ziel = e.target;
+          const innen = ziel.matches('img') ? [ziel as HTMLImageElement] : Array.from(ziel.querySelectorAll<HTMLImageElement>('img[data-nah]'));
+          innen.forEach(laden);
+          bildBeobachter.unobserve(ziel);
+        });
+      }, { rootMargin: '250px 0px' });
+      ziele.forEach((z) => bildBeobachter.observe(z));
+
+      // Zusatzschriften erst laden, wenn die Vorschau-Grafik fast im Blickfeld ist
+      const vorschau = document.querySelector('#deine .v');
+      if (vorschau) {
+        const schriftBeobachter = new IntersectionObserver((eintraege) => {
+          if (!eintraege.some((e) => e.isIntersecting)) return;
+          schriftBeobachter.disconnect();
+          const link = document.createElement('link');
+          link.rel = 'stylesheet';
+          link.href = '/fonts/zusatz.css';
+          document.head.appendChild(link);
+        }, { rootMargin: '0px 0px 120px 0px' });
+        schriftBeobachter.observe(vorschau);
+      }
+    } else {
+      bilder.forEach(laden);
+    }
+  </script>
 </body>
 </html>

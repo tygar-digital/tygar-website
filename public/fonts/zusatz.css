@@ -1,0 +1,4 @@
+/* Zusatzschriften der Vorschau. Lokal gehostet (DSGVO). Wird erst kurz vor dem Abschnitt „Deine“ geladen. */
+@font-face{font-family:G;src:url(/fonts/gloock.woff2) format('woff2');font-weight:100 1000;font-display:swap}
+@font-face{font-family:F;src:url(/fonts/familjen-grotesk.woff2) format('woff2');font-weight:100 1000;font-display:swap}
+@font-face{font-family:X;src:url(/fonts/sofia-sans-extra-condensed.woff2) format('woff2');font-weight:100 1000;font-display:swap}
