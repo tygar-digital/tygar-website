@@ -9,8 +9,7 @@
 | | |
 |---|---|
 | Live | `main`, altes Design in Teal und Creme. Nichts mehr daran bauen |
-| Arbeitsbranch | `claude/nifty-bohr-nc3oj0` |
-| Neuester Stand | `claude/kind-dijkstra-cdap2a`, baut auf dem Arbeitsbranch auf und wartet auf Übernahme dorthin |
+| Arbeitsbranch | `claude/nifty-bohr-nc3oj0`, enthält den neuesten Stand |
 | Rückweg | Commit `ba81e45`, alte Website vor dem Umbau |
 
 ## Gerade in Arbeit
@@ -57,7 +56,7 @@ Einzelheiten und Empfehlungen zu O1 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 
 Nichts davon wird noch gebraucht:
 
-- `claude/umbau-umsetzung`, `claude/exciting-gates-kzblrk`: vollständig im Arbeitsbranch enthalten
+- `claude/umbau-umsetzung`, `claude/exciting-gates-kzblrk`, `claude/kind-dijkstra-cdap2a`: vollständig im Arbeitsbranch enthalten
 - `claude/sleepy-maxwell-b84my9`, `claude/remove-who-we-work-for-Dmk4N`: je eine Änderung am alten Design, überholt
 
 ## Regeln für jeden Chat
