@@ -13,7 +13,7 @@ Ein Schritt gilt erst als fertig, wenn **alle** seine Erfolgskriterien erfüllt 
 | 5 Bilder | Fundament | umgesetzt, Bildlizenzen nicht geprüft |
 | 6 Navigation und Start | Bauen | umgesetzt und freigegeben |
 | 7 „Und jetzt deine.“ | Bauen | umgesetzt, Test auf echten Handys offen |
-| 8 Übrige Sections | Bauen | umgesetzt und freigegeben, Preise offen (O2, O3) |
+| 8 Übrige Sections | Bauen | umgesetzt und freigegeben, Preise bestätigt |
 | 9 Anfrageformular | Bauen | umgesetzt, Formulardienst fehlt (O5) |
 | 10 Demos bereinigen | Aufräumen | umgesetzt, Löschliste wartet auf Jan |
 | 11 Recht, Google, Statistik | Aufräumen | teilweise, wartet auf O4, O6, O8 und Rechtsprüfung |
@@ -21,7 +21,7 @@ Ein Schritt gilt erst als fertig, wenn **alle** seine Erfolgskriterien erfüllt 
 | 13 Go-Live | Live gehen | offen |
 | 14 Auswertung | Live gehen | offen |
 
-**Reihenfolge:** Schritte 3 bis 9 brauchen die Freigabe aus Schritt 2. Schritte 10 und 11 können parallel dazu laufen. Go-Live wartet auf O2, O3, O4, O8 und O9.
+**Reihenfolge:** Schritte 3 bis 9 brauchen die Freigabe aus Schritt 2. Schritte 10 und 11 können parallel dazu laufen. Go-Live wartet auf O4, O8 und O9.
 
 Der Status hier ist ein Überblick, der laufende Stand steht in [STATUS.md](../../STATUS.md). Die Kästchen unten sind noch nicht einzeln abgehakt.
 

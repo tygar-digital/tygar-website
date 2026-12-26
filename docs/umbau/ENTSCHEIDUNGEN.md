@@ -18,19 +18,20 @@
 | Design (O1) | Am 25.12.2026 von Jan freigegeben, wie in der Vorschau gebaut. Danach von Jan präzisiert: siehe nächste Zeile |
 | Start und Ablauf | Im Start steht der Tiger still. Die drei Websites stehen im leichten Bogen, Elektriker vorn, Café und Friseur angeschrägt dahinter. Gelaufen wird nur im Ablauf, von links nach rechts |
 | Laufender Tiger | Am 26.12.2026 von Jan freigegeben: weicher Körper statt Logo-Flächen, geschmeidige Bewegung geht vor Geometrie |
+| Preise (O2) | Am 26.12.2026 von Jan bestätigt: 290 € einmalig und 29 € im Monat für die ersten fünf Betriebe, danach 490 € einmalig. Terminbuchung 90 € einmalig und 10 € im Monat |
+| Zusagen (O3) | Am 26.12.2026 von Jan bestätigt: monatlich kündbar, zwei Korrekturrunden |
 
 ## Noch offen
 
 | Nr. | Frage | Empfehlung | Blockiert |
 |---|---|---|---|
-| O2 | Preise: 290 € einmalig und 29 € im Monat für die ersten fünf Betriebe, danach 490 €. Terminbuchung 90 € und 10 € im Monat | So übernehmen | Go-Live |
-| O3 | Zusagen „monatlich kündbar“ und „zwei Korrekturrunden“ | Übernehmen, wenn sie zum Vertrag passen | Go-Live |
 | O4 | Hosting: Vercel Pro oder Cloudflare Pages? Der Gratistarif von Vercel ist nur für nicht-kommerzielle Seiten gedacht | Cloudflare Pages. Tarifbedingungen vor dem Wechsel nochmals prüfen | Go-Live |
 | O5 | Formulardienst | Formspree, wie in `CLAUDE.md` vorgesehen | Schritt 9 |
 | O6 | Statistik: Plausible oder Umami? | Plausible, weil ohne eigene Technik nutzbar | Schritt 14 |
 | O7 | Mailadresse mit eigener Domain? | Ja, wirkt seriöser als Gmail | Nichts |
 | O8 | Anschrift im Impressum ist Dortmund, geworben wird mit Köln und Bonn. Stimmt die Anschrift noch? | Prüfen | Go-Live |
 | O9 | Kurze schriftliche Bestätigung von Physiotherapie Nebel | Einholen, außerhalb des Repos ablegen | Go-Live |
+| O10 | Was passiert nach einer Kündigung mit Website und Domain? | Domain geht an den Kunden, Website-Dateien auf Wunsch auch. Als Frage auf die Website und in den Vertrag | Nichts, aber vor dem ersten Kunden klären |
 
 ## Verworfen, nicht wieder vorschlagen
 

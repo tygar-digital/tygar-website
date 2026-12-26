@@ -18,13 +18,12 @@ Nichts. Wer etwas beginnt, trägt hier Aufgabe, Branch und Datum ein.
 
 ## Offen: braucht Jan
 
-Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/umbau/ENTSCHEIDUNGEN.md).
+Einzelheiten und Empfehlungen zu O4 bis O10 stehen in [ENTSCHEIDUNGEN.md](docs/umbau/ENTSCHEIDUNGEN.md).
 
 | Nr. | Punkt | Blockiert Go-Live |
 |---|---|---|
 | – | „Und jetzt deine.“ auf echtem iPhone und Android testen: Bleibt die Vorschau bei offener Tastatur sichtbar? | ja |
 | – | Neuen Start (drei Websites im Bogen) in der Vorschau ansehen und bestätigen. Der laufende Tiger ist bestätigt | ja |
-| O2, O3 | Preise, „monatlich kündbar“, „zwei Korrekturrunden“ | ja |
 | O4 | Hosting: Cloudflare Pages oder Vercel Pro | ja |
 | O5 | Formspree-Konto anlegen. Bis dahin verschickt das Formular nichts | ja |
 | O8 | Anschrift im Impressum. Dort steht außerdem „Einzelgewerbe“ und zugleich § 18 EStG (freiberuflich), nur eines kann stimmen | ja |
@@ -32,6 +31,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 | – | Rechtstexte per Generator oder Anwalt prüfen | ja |
 | – | [Löschliste](docs/umbau/loeschliste.md) freigeben: 14 ungenutzte Bilder, rund 100 MB | nein |
 | – | Alte Branches löschen, siehe unten | nein |
+| O10 | Was nach einer Kündigung mit Website und Domain passiert | nein |
 | O6, O7 | Statistikdienst, Mailadresse mit eigener Domain | nein |
 
 ## Offen: macht Claude
@@ -48,6 +48,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 
 | Datum | Was |
 |---|---|
+| 26.12.2026 | Jan hat Preise und Zusagen bestätigt (O2, O3). Späterer Preis von 490 € steht jetzt auf der Website |
 | 26.12.2026 | Jan hat den laufenden Tiger freigegeben |
 | 26.12.2026 | Laufender Tiger neu gezeichnet: weicher Körper statt Logo-Flächen, Streifen und Muskeln bewegen sich mit. Start-Tiger bleibt im Logo-Stil |
 | 25.12.2026 | Gang verfeinert: Hinterbeine aufrechter, Oberschenkel und Schulter bewegen sich mit, ferne Beine dunkler |
