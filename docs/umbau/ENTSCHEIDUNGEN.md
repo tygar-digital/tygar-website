@@ -17,6 +17,7 @@
 | Physiotherapie Nebel | Darf gezeigt werden |
 | Design (O1) | Am 25.12.2026 von Jan freigegeben, wie in der Vorschau gebaut. Danach von Jan präzisiert: siehe nächste Zeile |
 | Start und Ablauf | Im Start steht der Tiger still. Die drei Websites stehen im leichten Bogen, Elektriker vorn, Café und Friseur angeschrägt dahinter. Gelaufen wird nur im Ablauf, von links nach rechts |
+| Laufender Tiger | Am 26.12.2026 von Jan freigegeben: weicher Körper statt Logo-Flächen, geschmeidige Bewegung geht vor Geometrie |
 
 ## Noch offen
 

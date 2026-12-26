@@ -1,6 +1,6 @@
 # Status Tygar-Website
 
-**Stand:** 25.12.2026 · Einzige Stelle für den aktuellen Stand, gilt für alle Chats.
+**Stand:** 26.12.2026 · Einzige Stelle für den aktuellen Stand, gilt für alle Chats.
 
 **In einem Satz:** Die neue Website ist fertig gebaut und geprüft. Live ist noch die alte. Bis zum Go-Live fehlen vor allem Entscheidungen von Jan.
 
@@ -23,7 +23,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 | Nr. | Punkt | Blockiert Go-Live |
 |---|---|---|
 | – | „Und jetzt deine.“ auf echtem iPhone und Android testen: Bleibt die Vorschau bei offener Tastatur sichtbar? | ja |
-| – | Neuen Start und laufenden Tiger im Ablauf in der Vorschau ansehen und bestätigen | ja |
+| – | Neuen Start (drei Websites im Bogen) in der Vorschau ansehen und bestätigen. Der laufende Tiger ist bestätigt | ja |
 | O2, O3 | Preise, „monatlich kündbar“, „zwei Korrekturrunden“ | ja |
 | O4 | Hosting: Cloudflare Pages oder Vercel Pro | ja |
 | O5 | Formspree-Konto anlegen. Bis dahin verschickt das Formular nichts | ja |
@@ -48,6 +48,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 
 | Datum | Was |
 |---|---|
+| 26.12.2026 | Jan hat den laufenden Tiger freigegeben |
 | 26.12.2026 | Laufender Tiger neu gezeichnet: weicher Körper statt Logo-Flächen, Streifen und Muskeln bewegen sich mit. Start-Tiger bleibt im Logo-Stil |
 | 25.12.2026 | Gang verfeinert: Hinterbeine aufrechter, Oberschenkel und Schulter bewegen sich mit, ferne Beine dunkler |
 | 25.12.2026 | Gang des Tigers nach Jans Rückmeldung neu gebaut: Skelett einer Großkatze, lange langsame Schritte, keine Löcher mehr |
