@@ -147,8 +147,8 @@ p{text-wrap:pretty}
 .path{height:clamp(110px,12vw,210px);border-bottom:2px solid var(--b);position:relative}
 .path svg{position:absolute;bottom:0;width:clamp(180px,17.5vw,320px);left:0;overflow:visible;will-change:transform}
 .path path{fill:var(--b);stroke:#F1F53F;stroke-width:.4;stroke-linejoin:round;paint-order:stroke}
-.path path:nth-child(odd){fill:#F1F53F}
-.path path:nth-child(2){fill:#560A31} /* ferne Beine im Schatten */
+.path path:nth-child(even){fill:#F1F53F;stroke:none}
+.path path:nth-child(1){fill:#560A31} /* ferne Beine im Schatten */
 .way ol{display:grid;grid-template-columns:repeat(4,1fr);gap:3vw;padding-top:26px}
 .way li b{font-weight:500;font-size:17px}
 .way li h3{margin:6px 0 8px}

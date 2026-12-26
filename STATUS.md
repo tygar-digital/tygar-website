@@ -48,6 +48,7 @@ Einzelheiten und Empfehlungen zu O2 bis O9 stehen in [ENTSCHEIDUNGEN.md](docs/um
 
 | Datum | Was |
 |---|---|
+| 26.12.2026 | Laufender Tiger neu gezeichnet: weicher Körper statt Logo-Flächen, Streifen und Muskeln bewegen sich mit. Start-Tiger bleibt im Logo-Stil |
 | 25.12.2026 | Gang verfeinert: Hinterbeine aufrechter, Oberschenkel und Schulter bewegen sich mit, ferne Beine dunkler |
 | 25.12.2026 | Gang des Tigers nach Jans Rückmeldung neu gebaut: Skelett einer Großkatze, lange langsame Schritte, keine Löcher mehr |
 | 25.12.2026 | Start wie im Originalvorschlag: drei Websites im Bogen, Tiger steht. Tiger im Ablauf läuft mit neuer Gehbewegung |

@@ -42,7 +42,7 @@ Nur in der Vorschau: Gloock (Café), Familjen Grotesk (Café, Handwerk, Praxis),
 | Vorschau wechselt Design | Neues Design schiebt sich in 0,6 s von oben auf |
 | Vorführung | Tippt vier Beispielnamen, startet erst sichtbar, stoppt bei Klick ins Feld |
 | Tiger im Start | Steht still |
-| Tiger im Ablauf | Geht beim Scrollen die Linie entlang, nur von links nach rechts, in eigenem Tempo. Pfoten rutschen nicht. Die fernen Beine sind ein dunklerer Beere-Ton (`#560A31`), nur für die Tiefe |
+| Tiger im Ablauf | Geht beim Scrollen die Linie entlang, nur von links nach rechts, in eigenem Tempo. Pfoten rutschen nicht. Weiche Form statt Logo-Facetten, damit sich der ganze Körper mitbewegt (Vorgabe Jan, 26.12.2026). Die fernen Beine sind ein dunklerer Beere-Ton (`#560A31`), nur für die Tiefe |
 | Beispiele | Gewählte Website scrollt langsam |
 
 Bei `prefers-reduced-motion` entfällt alles davon, der Endzustand ist sofort da.
